@@ -111,7 +111,7 @@ Chatbots de atención y agendamiento de citas por WhatsApp, con horarios por pro
 
 `n8n` `WhatsApp Business API` `PostgreSQL` `LLM`
 
-[Repositorio](https://github.com/MarSalvatore28/automataSalvatore-s)
+*Proyectos para clientes · código privado*
 
 </td>
 </tr>
@@ -121,7 +121,19 @@ Chatbots de atención y agendamiento de citas por WhatsApp, con horarios por pro
 
 - **Plataforma de telemedicina:** videollamadas entre médico y paciente con WebRTC, hecha a medida.
 - **PrintFlow:** sistema que registra los contadores de impresoras que llegan por correo, valida las lecturas y calcula la facturación mensual. Lo hicimos en equipo en la ESPOL, con CI/CD y despliegue en Azure. [Backend](https://github.com/MarSalvatore28/SE2-4-Printflow) · [Frontend](https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend)
-- **Sunflower Travelers:** página para una agencia de viajes. [Repositorio](https://github.com/MarSalvatore28/sunflower-travelers)
+- **Dashboard del clima:** pronóstico con datos de Open-Meteo, gráficos y tabla por hora, en React y TypeScript. [Demo](https://marsalvatore28.github.io/DashboardSalvatore) · [Repositorio](https://github.com/MarSalvatore28/DashboardSalvatore)
+- **Landing para consultorio dental:** [Demo](https://landingsalvatore.vercel.app) · [Repositorio](https://github.com/MarSalvatore28/landingsalvatore)
+
+## Repositorios destacados
+
+| Repositorio | Qué es |
+|---|---|
+| [SE2-4-Printflow](https://github.com/MarSalvatore28/SE2-4-Printflow) | API en Node, Express y PostgreSQL: ingesta de correos, validaciones, facturación, CI/CD y despliegue en Azure |
+| [SE2-4-Printflow-Frontend](https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend) | Web en React y TypeScript con avisos en tiempo real y exportación a PDF y Excel |
+| [backToner](https://github.com/MarSalvatore28/backToner) | Backend del e-commerce TonerExpress: catálogo, carrito, pagos con Datafast, pedidos e inventario |
+| [DashboardSalvatore](https://github.com/MarSalvatore28/DashboardSalvatore) | Dashboard del clima en React, TypeScript y Material UI |
+| [landingsalvatore](https://github.com/MarSalvatore28/landingsalvatore) | Landing page para un consultorio dental |
+| [gym-membership-quote](https://github.com/MarSalvatore28/gym-membership-quote) | Python con pruebas en pytest e integración continua con GitHub Actions |
 
 ---
 
