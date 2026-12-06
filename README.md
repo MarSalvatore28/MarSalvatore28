@@ -8,7 +8,7 @@ Páginas web, tiendas online, facturación electrónica del SRI, chatbots y auto
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0983405137-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/593983405137)
 [![Email](https://img.shields.io/badge/Email-marsalvatore2801%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marsalvatore2801@gmail.com)
-[![Portafolio](https://img.shields.io/badge/Portafolio-marsalvatore28.github.io-4A90E2?style=for-the-badge)](https://marsalvatore28.github.io/MarSalvatore28)
+[![Portafolio](https://img.shields.io/badge/Portafolio-marsalvatore28.github.io-d8483b?style=for-the-badge)](https://marsalvatore28.github.io/MarSalvatore28/)
 
 </div>
 
@@ -92,7 +92,7 @@ E-commerce completo de suministros de impresión, con frontend y backend propios
 <tr>
 <td width="50%" valign="top">
 
-### ERP para clínica odontológica
+### ERP: clínica odontológica y ERPNext con SRI
 <img src="img/erp.png" alt="ERP" width="100%"/>
 
 ERP en producción con 6 módulos: pacientes, citas, tratamientos, facturación, abonos e inventario, sobre una sola base de datos. También hice ERPNext con facturación SRI.
@@ -128,6 +128,8 @@ Chatbots de atención y agendamiento de citas por WhatsApp, con horarios por pro
 
 | Repositorio | Qué es |
 |---|---|
+| [cinta](https://github.com/MarSalvatore28/cinta) | App de escritura tipo máquina de escribir: instalable, sin conexión, con ambientes según la hora · [probar](https://cinta-32z.pages.dev) |
+| [ec-validaciones](https://github.com/MarSalvatore28/ec-validaciones) | Librería open source: cédula, RUC y clave de acceso del SRI, IVA · [demo](https://ec-validaciones.pages.dev) |
 | [SE2-4-Printflow](https://github.com/MarSalvatore28/SE2-4-Printflow) | API en Node, Express y PostgreSQL: ingesta de correos, validaciones, facturación, CI/CD y despliegue en Azure |
 | [SE2-4-Printflow-Frontend](https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend) | Web en React y TypeScript con avisos en tiempo real y exportación a PDF y Excel |
 | [backToner](https://github.com/MarSalvatore28/backToner) | Backend del e-commerce TonerExpress: catálogo, carrito, pagos con Datafast, pedidos e inventario |

@@ -1,243 +1,304 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portafolio de Marlo Valle — Desarrollador, estudiante de Ingeniería en Computación en ESPOL.">
-  <title>🦇 Eu Bruh, Soy Marlo Valle 🦇</title>
-  <link rel="icon" href="https://github.githubassets.com/favicons/favicon.svg">
-  <style>
-    :root{
-      --bg:#0d1117; --muted:#8b949e; --text:#c9d1d9; --accent:#58a6ff; --panel:#01040966;
-    }
-    html,body{height:100%;}
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial;
-      margin: 0; padding: 18px;
-      -webkit-font-smoothing:antialiased;
-    }
-    .wrap{max-width:1100px;margin:20px auto;padding:26px;border-radius:12px}
-    .card{background:transparent}
-    .center{text-align:center}
-    h1{color:var(--accent);margin:6px 0;font-size:34px}
-    h2{color:var(--accent);margin:18px 0 8px}
-    h3{color:var(--accent);margin:12px 0}
-    p{color:var(--text);margin:8px 0}
-    hr{border:none;border-top:1px solid #22272b;margin:20px 0}
-    blockquote{border-left:4px solid var(--accent);padding-left:14px;color:#a8b3c1;margin:18px 0}
-    table{width:100%;border-collapse:collapse}
-    td, th{padding:8px;vertical-align:top}
-    .badges img{margin:6px}
-    img.responsive{max-width:100%;height:auto;border-radius:8px}
-    /* BATMAN grande y responsivo */
-    .batman{width:420px;max-width:86%;border-radius:12px;display:block;margin:14px auto}
-    /* Proyectos lado a lado en pantallas grandes */
-    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-    @media(max-width:900px){.projects{grid-template-columns:1fr}.batman{width:320px}}
-    .project-card{background:transparent;padding:6px}
-    .links img{margin:6px}
-    .footer{margin-top:26px;text-align:center;color:var(--muted)}
-    a{color:var(--accent)}
-    /* tabla estilo "perfil" */
-    .info-table{max-width:700px;margin:0 auto;border:1px solid #22272b;border-radius:8px;overflow:hidden}
-    .info-table tr:nth-child(even){background:rgba(255,255,255,0.02)}
-    .info-table td{border-bottom:1px solid #151719}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marlo Valle · Desarrollador full stack</title>
+<meta name="description" content="Marlo Valle, desarrollador full stack en Guayaquil: páginas web, tiendas online, facturación electrónica del SRI, chatbots y automatización.">
+<meta property="og:title" content="Marlo Valle · Desarrollador full stack">
+<meta property="og:description" content="Páginas web, tiendas online, facturación electrónica del SRI, chatbots y automatización. Guayaquil, Ecuador.">
+<meta property="og:image" content="https://marsalvatore28.github.io/MarSalvatore28/img/cinta.jpg">
+<meta name="theme-color" content="#0e1013">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal pero profesional, para clientes y reclutadores
+   IDEA una hoja escrita a máquina sobre un escritorio de noche: el mismo mundo de Cinta, su proyecto estrella
+   PICTURE la hoja de presentación con su nombre tecleado, apoyada en el riel con el cabezal
+   COLOUR escritorio grafito, papel marfil, rojo de cinta como acento único
+   TYPE Courier Prime para títulos y lo escrito en papel, IBM Plex Sans para el resto
+   LAYOUT hoja grande arriba con los datos clave a su lado; proyectos en hojas; luego servicios, experiencia y contacto */
+:root{color-scheme:dark;--desk:#0e1013;--desk2:#08090b;--paper:#f3eee3;--ink:#ece7dd;--ink2:#9a958b;--tinta:#1b1a18;--red:#d8483b;--line:rgba(255,255,255,.09);--card:#15181d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:radial-gradient(60% 40% at 50% 0%,rgba(255,200,140,.10),transparent 70%),var(--desk);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);background:rgba(14,16,19,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .logo{font:700 18px "Courier Prime",monospace;text-decoration:none;margin-right:auto}
+nav .logo b{color:var(--red)}
+nav .links{display:flex;gap:18px;font-size:15px}
+nav .links a{text-decoration:none;color:var(--ink2)}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:var(--card);white-space:nowrap}
+.btn.rojo{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover{filter:brightness(1.1)}
+h2{font:700 clamp(28px,3.4vw,40px)/1.1 "Courier Prime",monospace;letter-spacing:-.01em;margin:0 0 8px}
+.sub{color:var(--ink2);margin:0 0 28px;max-width:60ch}
+/* Portada: la hoja escrita a máquina */
+.portada{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hoja{position:relative;background:linear-gradient(100deg,#f7f3ea,var(--paper) 40%,#ece6d9);color:var(--tinta);padding:clamp(28px,4vw,48px) clamp(22px,4vw,48px) clamp(26px,3vw,36px);border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.3),0 40px 70px -30px rgba(0,0,0,.95),0 0 120px -30px rgba(255,200,140,.35);font-family:"Courier Prime",monospace}
+.hoja h1{font:700 clamp(40px,6.4vw,74px)/1 "Courier Prime",monospace;margin:0 0 14px;letter-spacing:-.02em}
+.hoja .rol{font-size:clamp(17px,2vw,21px);margin:0 0 18px;min-height:1.4em}
+.hoja .rol .cursor{display:inline-block;width:.6em;height:2px;background:var(--red);vertical-align:-2px;margin-left:2px;animation:parpadeo 1.1s steps(1) infinite}
+@keyframes parpadeo{50%{opacity:0}}
+.hoja p{margin:0 0 12px;font-size:16px;line-height:1.6;max-width:56ch}
+.hoja .acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font-family:"IBM Plex Sans",sans-serif}
+.hoja .acc .btn{border-color:rgba(0,0,0,.18);background:transparent;color:var(--tinta)}
+.hoja .acc .btn.rojo{background:var(--red);border-color:var(--red);color:#fff}
+.riel{position:relative;height:14px;margin:-2px -18px 0;border-radius:8px;background:linear-gradient(#9aa1a9,#4a5058 35%,#22262b 70%,#121417);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 18px -6px rgba(0,0,0,.8)}
+.riel::after{content:"";position:absolute;left:26%;top:-10px;width:64px;height:32px;border-radius:10px;background:linear-gradient(#4a5058,#24282d 60%,#1a1d21);border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.riel::before{content:"";position:absolute;left:calc(26% + 12px);top:2px;width:40px;height:6px;border-radius:3px;background:linear-gradient(90deg,#0c0c0b 50%,var(--red) 50%);z-index:1}
+.datos{display:grid;gap:14px}
+.dato{border-left:2px solid var(--red);padding:2px 0 2px 16px}
+.dato b{display:block;font:700 20px/1.25 "Courier Prime",monospace}
+.dato span{color:var(--ink2);font-size:15px}
+/* Proyectos */
+.proyectos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.p{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.p.grande{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.p .img{aspect-ratio:16/10;background:#0a0b0d;overflow:hidden;border-bottom:1px solid var(--line)}
+.p.grande .img{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}
+.p img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.p .txt{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.p h3{font:700 22px/1.2 "Courier Prime",monospace;margin:0}
+.p .tipo{font-size:13px;color:var(--red);font-weight:600}
+.p p{margin:0;color:#cfcac0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font:500 12.5px "IBM Plex Sans";padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.06);color:var(--ink2)}
+.ligas{display:flex;flex-wrap:wrap;gap:8px}
+.ligas a{font-size:14px;font-weight:600;text-decoration:none;padding:7px 12px;border-radius:10px;border:1px solid var(--line)}
+.ligas a:hover{border-color:var(--red)}
+.ligas .priv{font-size:13px;color:var(--ink2);padding:7px 0}
+.sinimg{display:grid;place-items:center;font:700 30px "Courier Prime",monospace;color:#3a3f47;background:repeating-linear-gradient(-45deg,#101216 0 12px,#13161b 12px 24px)}
+/* Servicios, experiencia, tecnologías */
+.servicios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.s{background:var(--paper);color:var(--tinta);border-radius:4px;padding:20px;box-shadow:0 24px 40px -26px rgba(0,0,0,.9)}
+.s h3{font:700 19px/1.25 "Courier Prime",monospace;margin:0 0 8px}
+.s p{margin:0;font-size:15px;color:#3d3a34}
+.exp{display:grid;gap:0;border-left:1px solid var(--line);margin-left:6px}
+.e{position:relative;padding:0 0 26px 26px}
+.e::before{content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px var(--desk)}
+.e h3{font:600 18px/1.3 "IBM Plex Sans";margin:0}
+.e .donde{color:var(--ink2);font-size:14px;margin:2px 0 6px}
+.e p{margin:0;color:#cfcac0;max-width:75ch}
+.tec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.t{border:1px solid var(--line);border-radius:14px;padding:16px}
+.t b{display:block;font:700 16px "Courier Prime",monospace;margin-bottom:6px}
+.t span{color:var(--ink2);font-size:14.5px}
+.contacto{background:var(--paper);color:var(--tinta);border-radius:6px;padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center;box-shadow:0 40px 70px -30px rgba(0,0,0,.95)}
+.contacto h2{color:var(--tinta)}
+.contacto p{margin:0;color:#3d3a34}
+.contacto .lista{display:grid;gap:10px}
+.contacto .lista a{display:flex;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:12px;border:1.5px solid rgba(0,0,0,.14);text-decoration:none;font-weight:600}
+.contacto .lista a span{font-weight:400;color:#5c574e;overflow-wrap:anywhere;text-align:right}
+.contacto .lista a:hover{border-color:var(--red)}
+footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px}
+@media(max-width:860px){.portada{grid-template-columns:1fr}.p.grande{grid-column:auto;display:flex}.p.grande .img{aspect-ratio:16/10;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.proyectos{grid-template-columns:1fr}.contacto{grid-template-columns:1fr}nav .links{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hoja .rol .cursor{animation:none}}
+</style>
 </head>
 <body>
-  <div class="wrap card">
-    <div class="center">
-      <h1>🦇 Eu Bruh, Soy Marlo Valle 🦇</h1>
-      <p><em>(Mar pa los compas)</em><br><strong>P.D:</strong> I'M BATMAN 🦇</p>
+<nav>
+  <a class="logo" href="#inicio">marlo<b>.</b>valle</a>
+  <div class="links"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></div>
+  <a class="btn rojo" href="https://wa.me/593983405137">Escríbeme</a>
+</nav>
 
-      <!-- BATMAN GIF - agrandado -->
-      <img src="img/batman.gif" alt="Batman GIF" class="batman responsive">
-
-      <hr>
-    </div>
-
-    <h3>💬 Sobre mí</h3>
-
-    <p>
-      Eu Bruh, soy <strong>Marlo Valle</strong> (Mar,marci,marsito pa los más compas). Estudio <strong>Ingeniería en Computación en ESPOL</strong> y básicamente vivo trabajando como desarrollador, escuchando música y en mis clases, amo mucho el café y de vez en cuando tengo una que otra crisis existencial del tipo "¿por qué no se ejecuta estoooooo?".
-    </p>
-
-    <p>
-      Me gusta el <strong>desarrollo web</strong> (siempre busco hacer web pages bajo pedido y que sean lindas con chatbots y buenas interfaces), me gusta aún más la <strong>automatización con n8n</strong> (porque si algo se puede automatizar, ¿para qué hacerlo manual?, sumado al hecho de que he ehcho muchos flujos para hacerme la vida más fácil amo eso), y todo lo relacionado con <strong>IA aplicada</strong> he desarrollado muchos chatbots de atención al cliente donde le cargo un contexto para que sepa de que hablar, ahora busco hacer Talkbots. También me meto con sistemas más "serios" como <strong>facturación electrónica</strong> y <strong>bots inteligentes</strong> porque me gusta subir de nivel en todo lo que hago siempre asi que modo chambeador 24/7.
-    </p>
-
-    <p>Mi filosofía es simple: Para todo hay solución menos para la muerte(o eso creo).</p>
-
-    <blockquote>
-      "Entre tasas de café y leer la documentación se encuentra la solución"  
-      — Mar, debuggeando a las 3 AM muerto de sueño y sin poder mimir
-    </blockquote>
-
-    <hr>
-
-    <h2>📌 Contenido</h2>
-    <ul>
-      <li><a href="#info">Información Personal</a></li>
-      <li><a href="#proyectos">Proyectos Destacados</a></li>
-      <li><a href="#tech">Tecnologías y Herramientas</a></li>
-      <li><a href="#stats">Stats</a></li>
-    </ul>
-
-    <hr id="info">
-    <h2 class="center">👤 Información Personal</h2>
-
-    <div class="center">
-      <table class="info-table">
-        <tr><td><strong>Nombre</strong></td><td>Marlo Valle</td></tr>
-        <tr><td><strong>Alias</strong></td><td>Mar</td></tr>
-        <tr><td><strong>Ocupación</strong></td><td>Estudiante & Desarrollador</td></tr>
-        <tr><td><strong>Ciudad</strong></td><td>Guayaquil 🇪🇨</td></tr>
-        <tr><td><strong>Email</strong></td><td><a href="mailto:mcvalle@espol.edu.ec">mcvalle@espol.edu.ec</a></td></tr>
-        <tr><td><strong>GitHub</strong></td><td><a href="https://github.com/MarSalvatore28">@MarSalvatore28</a></td></tr>
-        <tr><td><strong>Portfolio</strong></td><td><a href="https://marsalvatore28.github.io/MarSalvatore28">https://marsalvatore28.github.io/MarSalvatore28</a></td></tr>
-      </table>
-    </div>
-
-    <hr id="proyectos">
-    <h2 class="center">🚀 Proyectos Destacados</h2>
-
-    <div class="projects">
-      <div class="project-card center">
-        <h3>⚖️ NexoLegal</h3>
-        <h4>Plataforma Legal Profesional</h4>
-        <a href="https://www.nexolegal.org" target="_blank">
-          <img src="https://raw.githubusercontent.com/MarSalvatore28/MarSalvatore28/main/img/nexolegal.png" alt="NexoLegal Preview" class="responsive">
-        </a>
-        <p>Sitio web profesional que presenta servicios legales, información de contacto y casos destacados. Diseño elegante y responsivo enfocado en la experiencia del usuario.</p>
-        <div class="badges">
-          <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-          <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
-          <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind">
-        </div>
-        <p class="links"><a href="https://www.nexolegal.org" target="_blank"><img src="https://img.shields.io/badge/🌐_Ver_Sitio-4A90E2?style=for-the-badge" alt="Ver Sitio"></a> <a href="https://github.com/MarSalvatore28/NexoLegal" target="_blank"><img src="https://img.shields.io/badge/📂_Repositorio-181717?style=for-the-badge&logo=github" alt="Repo"></a></p>
+<main id="inicio">
+<section class="band"><div class="wrap portada">
+  <div>
+    <div class="hoja">
+      <h1>Marlo Valle</h1>
+      <p class="rol"><span id="rol">Desarrollador full stack en Guayaquil.</span><span class="cursor"></span></p>
+      <p>Hago productos completos para negocios: la base de datos, la API, la interfaz y la puesta en producción. Y después me quedo para mantenerlos.</p>
+      <p>Trabajo con lo que se necesita en Ecuador: facturación electrónica del SRI, pagos locales, pedidos por WhatsApp y sistemas que el dueño puede manejar solo.</p>
+      <div class="acc">
+        <a class="btn rojo" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="cv/Marlo-Valle-CV.pdf" download>Descargar CV</a>
+        <a class="btn" href="https://github.com/MarSalvatore28">GitHub</a>
       </div>
-
-      <div class="project-card center">
-        <h3>🖨️ TonerExpress</h3>
-        <h4>E-commerce Completo</h4>
-        <a href="https://tonerexpress-ec.com" target="_blank">
-          <img src="https://raw.githubusercontent.com/MarSalvatore28/MarSalvatore28/main/img/tonerexpress.png" alt="TonerExpress Preview" class="responsive">
-        </a>
-        <p>Tienda en línea con carrito de compras, sistema de pagos integrado y gestión dinámica de productos. Panel administrativo con gestión de inventario en tiempo real.</p>
-        <div class="badges">
-          <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-          <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
-          <img src="https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express">
-          <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-        </div>
-        <p class="links"><a href="https://tonerexpress-ec.com" target="_blank"><img src="https://img.shields.io/badge/🌐_Ver_Sitio-FF6B35?style=for-the-badge" alt="Ver Sitio"></a> <a href="https://github.com/MarSalvatore28/alpha_Florencia" target="_blank"><img src="https://img.shields.io/badge/📂_Frontend-181717?style=for-the-badge&logo=github" alt="Frontend Repo"></a> <a href="https://github.com/MarSalvatore28/BackToner" target="_blank"><img src="https://img.shields.io/badge/📂_Backend-181717?style=for-the-badge&logo=github" alt="Backend Repo"></a></p>
-      </div>
-
-      <div class="project-card center">
-        <h3>💼 ERPNext SRI</h3>
-        <h4>Sistema ERP Empresarial</h4>
-        <a href="https://github.com/MarSalvatore28/ErpSRI" target="_blank">
-          <img src="https://raw.githubusercontent.com/MarSalvatore28/MarSalvatore28/main/img/erp.png" alt="ERP Preview" class="responsive">
-        </a>
-        <p>Sistema ERP completo con facturación electrónica enlazado al SRI de Ecuador. Gestión de inventarios, clientes, proveedores y reportería avanzada para empresas.</p>
-        <div class="badges">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-          <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white" alt="Frappe">
-          <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" alt="ERPNext">
-          <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
-        </div>
-        <p class="links"><a href="https://github.com/MarSalvatore28/ErpSRI" target="_blank"><img src="https://img.shields.io/badge/📂_Ver_Repositorio-8B5CF6?style=for-the-badge&logo=github" alt="Repo"></a></p>
-      </div>
-
-      <div class="project-card center">
-        <h3>🤖 AI Automation Hub</h3>
-        <h4>Chatbots & Automatización</h4>
-        <a href="https://github.com/MarSalvatore28/automataSalvatore-s.git" target="_blank">
-          <img src="https://raw.githubusercontent.com/MarSalvatore28/MarSalvatore28/main/img/automata.png" alt="Automation Preview" class="responsive">
-        </a>
-        <p>Backend robusto para e-commerce y automatizaciones empresariales. Integra chatbots inteligentes, flujos con n8n y capacidades de IA con OpenAI para procesos automatizados.</p>
-        <div class="badges">
-          <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node">
-          <img src="https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express">
-          <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-          <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-        </div>
-        <p class="links"><a href="https://github.com/MarSalvatore28/automataSalvatore-s.git" target="_blank"><img src="https://img.shields.io/badge/📂_Ver_Repositorio-06B6D4?style=for-the-badge&logo=github" alt="Repo"></a></p>
-      </div>
-
     </div>
-
-    <hr>
-
-    <h2 id="tech" class="center">⚙️ Tecnologías y Herramientas</h2>
-    <div class="center badges">
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS"/>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-      </p>
-
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind"/>
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-      </p>
-
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node"/>
-        <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-        <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-        <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"/>
-      </p>
-
-      <p>
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-        <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white" alt="Frappe"/>
-      </p>
-
-      <p>
-        <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" alt="ERPNext"/>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VSCode"/>
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-      </p>
-    </div>
-
-    <hr id="stats">
-    <h2 class="center">📊 Stats</h2>
-    <div class="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=MarSalvatore28&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" alt="Mar's GitHub Stats" width="495" class="responsive">
-
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarSalvatore28&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="495" class="responsive">
-
-      <img src="https://github-readme-stats.vercel.app/api/others/streak?user=MarSalvatore28&theme=tokyonight&hide_border=true" alt="Streak" width="495" class="responsive" onerror="this.src='https://github-readme-streak-stats.herokuapp.com/?user=MarSalvatore28&theme=tokyonight&hide_border=true&background=0d1117'">
-    </div>
-
-    <hr>
-    <div class="center">
-      <h3>🦇 Conexiones</h3>
-      <p>
-        <a href="https://github.com/MarSalvatore28"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-        <a href="mailto:mcvalle@espol.edu.ec"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-        <a href="https://marsalvatore28.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"></a>
-      </p>
-
-      <p>⭐ <strong>Si llegaste hasta aquí, recuerda:</strong><br>
-      🦇 <em>No busco fama, busco propósito.</em><br>
-      💻 <em>Y café. Siempre café.</em></p>
-
-      <img src="https://komarev.com/ghpvc/?username=MarSalvatore28&color=58a6ff&style=for-the-badge" alt="Profile Views">
-
-      <div class="footer">© 2025 Marlo Valle — Hecho con café ☕ y código</div>
-    </div>
-
+    <div class="riel" aria-hidden="true"></div>
   </div>
+  <div class="datos">
+    <div class="dato"><b>Desde 2024</b><span>construyendo sistemas que hoy están en producción</span></div>
+    <div class="dato"><b>Facturación SRI</b><span>firma electrónica, autorización y RIDE, integrada a tiendas y ERP</span></div>
+    <div class="dato"><b>Chatbots y n8n</b><span>atención y agendamiento por WhatsApp con IA</span></div>
+    <div class="dato"><b>ESPOL</b><span>Ingeniería en Ciencias de la Computación, 7.º semestre</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="proyectos" style="padding-top:0"><div class="wrap">
+  <h2>Proyectos</h2>
+  <p class="sub">Algunos son de código abierto y otros son trabajos para clientes: de esos muestro lo que hacen, y el código queda privado.</p>
+  <div class="proyectos">
+    <article class="p grande">
+      <div class="img"><img src="img/cinta.jpg" alt="Cinta de noche: hoja oscura con texto escrito a máquina" loading="lazy"></div>
+      <div class="txt">
+        <span class="tipo">Producto propio · App instalable</span>
+        <h3>Cinta</h3>
+        <p>Una máquina de escribir en el navegador: escribes sobre el cabezal y, al pulsar Enter, la línea queda impresa. Luz que cambia con la hora del día, sonido sintetizado, tintas a elección, sprints, ideas para empezar y arrancar la hoja. Funciona sin conexión y se instala en el celular y la computadora.</p>
+        <div class="tags"><span>JavaScript</span><span>PWA</span><span>Service Worker</span><span>Web Audio</span><span>Cloudflare Pages</span></div>
+        <div class="ligas"><a href="https://cinta-32z.pages.dev">Probar la app</a><a href="https://github.com/MarSalvatore28/cinta">Código</a></div>
+      </div>
+    </article>
+    <article class="p grande">
+      <div class="img"><img src="img/ec-validaciones.jpg" alt="Demo de ec-validaciones validando un RUC" loading="lazy"></div>
+      <div class="txt">
+        <span class="tipo">Código abierto · Librería</span>
+        <h3>ec-validaciones</h3>
+        <p>Librería para validar cédula, RUC y clave de acceso de los comprobantes del SRI, generar claves de acceso y calcular el IVA. Sin dependencias, con tipos de TypeScript, pruebas automáticas y CI en GitHub Actions. El algoritmo de la clave se comprobó contra una clave real autorizada por el SRI.</p>
+        <div class="tags"><span>JavaScript</span><span>TypeScript</span><span>node:test</span><span>GitHub Actions</span></div>
+        <div class="ligas"><a href="https://ec-validaciones.pages.dev">Ver la demo</a><a href="https://github.com/MarSalvatore28/ec-validaciones">Código</a></div>
+      </div>
+    </article>
+    <article class="p">
+      <div class="img"><img src="img/tienda-online.jpg" alt="Tienda online de ejemplo con catálogo y carrito" loading="lazy"></div>
+      <div class="txt">
+        <span class="tipo">Plantilla para pymes</span>
+        <h3>Tienda online con factura SRI</h3>
+        <p>Catálogo con variantes, carrito con cupones, proforma en PDF, pagos, inventario, reportes y factura electrónica autorizada. Con el RUC del cliente, sus datos se llenan solos. Cada tienda nueva se configura desde el panel.</p>
+        <div class="tags"><span>Node.js</span><span>Express</span><span>SQLite</span><span>SRI</span></div>
+        <div class="ligas"><span class="priv">Código privado · demo bajo pedido</span></div>
+      </div>
+    </article>
+    <article class="p">
+      <div class="img"><img src="img/factura-sri.jpg" alt="Factura electrónica de prueba generada por el módulo" loading="lazy"></div>
+      <div class="txt">
+        <span class="tipo">Módulo reutilizable</span>
+        <h3>Facturación electrónica SRI</h3>
+        <p>API que recibe el cliente y los productos y devuelve la factura firmada, autorizada por el SRI, con su PDF y XML. Se conecta con WooCommerce, PHP, Node, Python o .NET. Notas de crédito, envío por correo y 79 pruebas automáticas.</p>
+        <div class="tags"><span>C#</span><span>.NET</span><span>XAdES</span><span>SRI</span></div>
+        <div class="ligas"><span class="priv">Código privado · demo bajo pedido</span></div>
+      </div>
+    </article>
+    <article class="p">
+      <div class="img"><img src="img/tonerexpress.png" alt="Tienda TonerExpress con su catálogo de productos" loading="lazy"></div>
+      <div class="txt">
+        <span class="tipo">Proyecto para cliente · En línea</span>
+        <h3>TonerExpress</h3>
+        <p>E-commerce de suministros de impresión con cuentas verificadas por correo, roles y permisos, catálogo por marca y modelo, carrito, pagos con tarjeta por Datafast, pedidos e inventario.</p>
+        <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MySQL</span><span>Datafast</span></div>
+        <div class="ligas"><a href="https://tonerexpress-ec.com">Ver la tienda</a><a href="https://github.com/MarSalvatore28/backToner">Backend</a></div>
+      </div>
+    </article>
+    <article class="p">
+      <div class="img"><img src="img/automata.png" alt="Flujo de n8n con WhatsApp y un agente de IA" loading="lazy"></div>
+      <div class="txt">
+        <span class="tipo">Automatización</span>
+        <h3>Chatbots y flujos con n8n</h3>
+        <p>Chatbots de atención y agendamiento de citas por WhatsApp, con horarios por profesional y excepciones; scraping para cargar la información de cada negocio y alta automática de empresas.</p>
+        <div class="tags"><span>n8n</span><span>WhatsApp Business API</span><span>LLM</span><span>PostgreSQL</span></div>
+        <div class="ligas"><span class="priv">Proyectos para clientes · código privado</span></div>
+      </div>
+    </article>
+    <article class="p">
+      <div class="img"><img src="img/erp.png" alt="Módulo SRI dentro de ERPNext" loading="lazy"></div>
+      <div class="txt">
+        <span class="tipo">ERP</span>
+        <h3>ERPNext con facturación SRI</h3>
+        <p>Módulo de facturación, notas de crédito y notas de débito electrónicas del SRI dentro de ERPNext, desplegado en AWS Lightsail para un cliente.</p>
+        <div class="tags"><span>ERPNext</span><span>Frappe</span><span>Python</span><span>AWS</span></div>
+        <div class="ligas"><span class="priv">Código privado</span></div>
+      </div>
+    </article>
+    <article class="p">
+      <div class="img sinimg" aria-hidden="true">ERP clínico</div>
+      <div class="txt">
+        <span class="tipo">Proyecto para cliente · En producción</span>
+        <h3>ERP para clínica odontológica</h3>
+        <p>Sistema a medida, en uso diario, con 6 módulos: pacientes, citas, tratamientos, facturación, abonos e inventario, sobre una sola base de datos. Me encargo también de su mantenimiento.</p>
+        <div class="tags"><span>React</span><span>PostgreSQL</span><span>Docker</span></div>
+        <div class="ligas"><span class="priv">Código privado</span></div>
+      </div>
+    </article>
+    <article class="p">
+      <div class="img sinimg" aria-hidden="true">PrintFlow</div>
+      <div class="txt">
+        <span class="tipo">Proyecto en equipo · ESPOL</span>
+        <h3>PrintFlow</h3>
+        <p>Sistema que recibe por correo los contadores de las impresoras, valida las lecturas y calcula la facturación mensual. Fui Scrum Master: CI con GitHub Actions y SonarCloud, y despliegue automático en Azure.</p>
+        <div class="tags"><span>Node.js</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>Azure</span></div>
+        <div class="ligas"><a href="https://github.com/MarSalvatore28/SE2-4-Printflow">Backend</a><a href="https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend">Frontend</a></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="servicios" style="padding-top:0"><div class="wrap">
+  <h2>Qué puedo hacer por tu negocio</h2>
+  <p class="sub">Desde una página para que te encuentren hasta el sistema con el que trabajas todos los días.</p>
+  <div class="servicios">
+    <div class="s"><h3>Página web</h3><p>Diseño a medida, adaptada al celular, con ubicación, galería y botón de WhatsApp.</p></div>
+    <div class="s"><h3>Tienda online</h3><p>Catálogo, carrito, pagos, inventario y panel para manejarla sin programador.</p></div>
+    <div class="s"><h3>Factura electrónica</h3><p>Facturas autorizadas por el SRI, integradas a tu tienda o a tu sistema actual.</p></div>
+    <div class="s"><h3>Chatbots y automatización</h3><p>Atención y citas por WhatsApp, y flujos que conectan tus herramientas.</p></div>
+    <div class="s"><h3>Sistemas a medida</h3><p>ERP, inventario, citas, reportes y paneles de control.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="experiencia" style="padding-top:0"><div class="wrap">
+  <h2>Experiencia</h2>
+  <p class="sub">El detalle completo está en mi <a href="cv/Marlo-Valle-CV.pdf" download>CV</a>.</p>
+  <div class="exp">
+    <div class="e"><h3>Desarrollador full stack independiente</h3><div class="donde">Guayaquil · 2025 – actualidad</div><p>Tienda online y módulo de facturación electrónica propios; sitios y e-commerce para clientes.</p></div>
+    <div class="e"><h3>Desarrollador full stack / Automation Engineer</h3><div class="donde">Empresa de software e inteligencia artificial · 2024 – actualidad</div><p>Suite de chatbots con IA para empresas y emprendedores: atención, agendamiento por WhatsApp, conciliación bancaria y recepcionista por voz. Pagos con Datafast y Stripe, frontend en React y despliegue de los servicios.</p></div>
+    <div class="e"><h3>Desarrollador de software</h3><div class="donde">Clínica dental · 2025 – actualidad</div><p>Diseño, desarrollo y mantenimiento del ERP de la clínica, en producción.</p></div>
+    <div class="e"><h3>Ayudante de administración de sistemas</h3><div class="donde">ESPOL, Centro de Información Bibliotecario · 2025</div><p>Mantenimiento de los equipos y sistemas de cómputo de la biblioteca.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Tecnologías</h2>
+  <p class="sub">Las que uso a diario en proyectos reales.</p>
+  <div class="tec">
+    <div class="t"><b>Frontend</b><span>React, TypeScript, Vite, Tailwind CSS, HTML y CSS</span></div>
+    <div class="t"><b>Backend</b><span>Node.js, Express, Django, .NET, APIs REST, Socket.IO</span></div>
+    <div class="t"><b>Datos</b><span>PostgreSQL, MySQL, SQLite, Supabase, Redis</span></div>
+    <div class="t"><b>Integraciones</b><span>SRI, WhatsApp Business API, Twilio, Datafast, Stripe, ERPNext</span></div>
+    <div class="t"><b>Automatización e IA</b><span>n8n, agentes y chatbots con LLM, web scraping</span></div>
+    <div class="t"><b>Infraestructura</b><span>Docker, GitHub Actions, AWS, Azure, Cloudflare</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="contacto" style="padding-top:0"><div class="wrap">
+  <div class="contacto">
+    <div>
+      <h2>¿Tienes un proyecto?</h2>
+      <p>Cuéntame qué necesitas y te respondo con una propuesta. Trabajo con avances semanales y entrego el código documentado.</p>
+    </div>
+    <div class="lista">
+      <a href="https://wa.me/593983405137">WhatsApp <span>098 340 5137</span></a>
+      <a href="mailto:marsalvatore2801@gmail.com">Correo <span>marsalvatore2801@gmail.com</span></a>
+      <a href="https://github.com/MarSalvatore28">GitHub <span>@MarSalvatore28</span></a>
+      <a href="cv/Marlo-Valle-CV.pdf" download>CV <span>PDF</span></a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer>Marlo Valle · Guayaquil, Ecuador · Esta página tiene el estilo de <a href="https://cinta-32z.pages.dev">Cinta</a>, una app que hice.</footer>
+
+<script>
+{
+  // El rol se escribe letra por letra, como en la máquina
+  const el = document.getElementById('rol');
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const frases = ['Desarrollador full stack en Guayaquil.', 'Facturación electrónica del SRI.', 'Chatbots y automatización con n8n.', 'Tiendas online para pymes.'];
+  if (!quieto && el) {
+    let f = 0, i = frases[0].length, borrando = true;
+    const paso = () => {
+      const t = frases[f];
+      if (borrando) { i--; if (i <= 0) { borrando = false; f = (f + 1) % frases.length; } }
+      else { i++; if (i >= frases[f].length) { borrando = true; el.textContent = frases[f]; return setTimeout(paso, 2600); } }
+      el.textContent = frases[f].slice(0, Math.max(0, i));
+      setTimeout(paso, borrando ? 28 : 55);
+    };
+    setTimeout(paso, 2600);
+  }
+}
+</script>
 </body>
 </html>
