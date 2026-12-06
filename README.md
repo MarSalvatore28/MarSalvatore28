@@ -130,6 +130,7 @@ Chatbots de atención y agendamiento de citas por WhatsApp, con horarios por pro
 |---|---|
 | [cinta](https://github.com/MarSalvatore28/cinta) | App de escritura tipo máquina de escribir: instalable, sin conexión, con ambientes según la hora · [probar](https://cinta-32z.pages.dev) |
 | [ec-validaciones](https://github.com/MarSalvatore28/ec-validaciones) | Librería open source: cédula, RUC y clave de acceso del SRI, IVA · [demo](https://ec-validaciones.pages.dev) |
+| [agenda](https://github.com/MarSalvatore28/agenda) | Reservas de citas en línea para consultorios con panel de administración, en Cloudflare Pages y D1 · [demo](https://agenda-29o.pages.dev) |
 | [SE2-4-Printflow](https://github.com/MarSalvatore28/SE2-4-Printflow) | API en Node, Express y PostgreSQL: ingesta de correos, validaciones, facturación, CI/CD y despliegue en Azure |
 | [SE2-4-Printflow-Frontend](https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend) | Web en React y TypeScript con avisos en tiempo real y exportación a PDF y Excel |
 | [backToner](https://github.com/MarSalvatore28/backToner) | Backend del e-commerce TonerExpress: catálogo, carrito, pagos con Datafast, pedidos e inventario |

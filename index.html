@@ -13,12 +13,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE personal pero profesional, para clientes y reclutadores
-   IDEA una hoja escrita a máquina sobre un escritorio de noche: el mismo mundo de Cinta, su proyecto estrella
-   PICTURE la hoja de presentación con su nombre tecleado, apoyada en el riel con el cabezal
-   COLOUR escritorio grafito, papel marfil, rojo de cinta como acento único
-   TYPE Courier Prime para títulos y lo escrito en papel, IBM Plex Sans para el resto
-   LAYOUT hoja grande arriba con los datos clave a su lado; proyectos en hojas; luego servicios, experiencia y contacto */
 :root{color-scheme:dark;--desk:#0e1013;--desk2:#08090b;--paper:#f3eee3;--ink:#ece7dd;--ink2:#9a958b;--tinta:#1b1a18;--red:#d8483b;--line:rgba(255,255,255,.09);--card:#15181d}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
@@ -96,6 +90,45 @@ h2{font:700 clamp(28px,3.4vw,40px)/1.1 "Courier Prime",monospace;letter-spacing:
 .contacto .lista a span{font-weight:400;color:#5c574e;overflow-wrap:anywhere;text-align:right}
 .contacto .lista a:hover{border-color:var(--red)}
 footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px}
+/* Filtros de proyectos */
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 22px}
+.chip{font:500 14px "IBM Plex Sans",sans-serif;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink2);cursor:pointer;transition:color .15s,border-color .15s,background .15s}
+.chip:hover{color:var(--ink);border-color:rgba(255,255,255,.25)}
+.chip[aria-pressed="true"]{background:var(--paper);border-color:var(--paper);color:var(--tinta)}
+.chip small{opacity:.6;margin-left:4px}
+.p{transition:opacity .25s,transform .25s}
+.p.oculto{display:none}
+.p.destello{animation:destello 1.4s ease}
+@keyframes destello{0%,100%{box-shadow:0 0 0 0 transparent}25%{box-shadow:0 0 0 3px var(--red)}}
+/* Explorador de tecnologías */
+.explorador{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
+.grupo{margin-bottom:18px}
+.grupo h3{font:600 13px "IBM Plex Sans";text-transform:uppercase;letter-spacing:.09em;color:var(--ink2);margin:0 0 8px}
+.grupo .chips{display:flex;flex-wrap:wrap;gap:8px}
+.grupo .chip{font-size:15px}
+.ficha{position:sticky;top:84px;background:linear-gradient(100deg,#f7f3ea,var(--paper) 40%,#ece6d9);color:var(--tinta);border-radius:3px;padding:26px 26px 22px;min-height:250px;box-shadow:0 0 0 1px rgba(0,0,0,.3),0 30px 60px -30px rgba(0,0,0,.95)}
+.ficha::after{content:"";position:absolute;left:-10px;right:-10px;bottom:-8px;height:10px;border-radius:6px;background:linear-gradient(#9aa1a9,#4a5058 35%,#22262b 70%,#121417)}
+.ficha-cab{display:flex;flex-direction:column;gap:2px;margin-bottom:12px}
+.ficha-grupo{font-size:12.5px;font-weight:600;color:var(--red);text-transform:uppercase;letter-spacing:.08em}
+.ficha-cab b{font:700 28px/1.1 "Courier Prime",monospace}
+.ficha p{font:400 17px/1.55 "Courier Prime",monospace;margin:0 0 16px;min-height:5em}
+.ficha p .cursor{display:inline-block;width:.55em;height:2px;background:var(--red);vertical-align:-2px;margin-left:1px;animation:parpadeo 1.1s steps(1) infinite}
+.ficha-pie{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+.ficha-pie span{color:#5c574e}
+.ficha-pie a{font-weight:600;text-decoration:none;padding:5px 11px;border-radius:999px;border:1.5px solid rgba(0,0,0,.16)}
+.ficha-pie a:hover{border-color:var(--red)}
+/* Cómo trabajo */
+.pasos{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:paso}
+.pasos button{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;color:var(--ink);font:600 16px "IBM Plex Sans";display:flex;flex-direction:column;gap:4px;transition:border-color .15s,background .15s}
+.pasos button span{font:700 14px "Courier Prime",monospace;color:var(--ink2)}
+.pasos button:hover{border-color:rgba(255,255,255,.25)}
+.pasos button[aria-pressed="true"]{border-color:var(--red);background:#1b1e24}
+.pasos button[aria-pressed="true"] span{color:var(--red)}
+.paso-detalle{border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px}
+.paso-detalle p{margin:0;color:#cfcac0;font-size:16.5px}
+.paso-detalle .ejemplo{border-left:2px solid var(--red);padding-left:14px;color:var(--ink2);font-size:14.5px}
+.paso-detalle .ejemplo b{display:block;color:var(--ink);font:700 15px "Courier Prime",monospace;margin-bottom:2px}
+@media(max-width:860px){.explorador,.paso-detalle{grid-template-columns:1fr}.ficha{position:relative;top:0;order:-1;min-height:0}.ficha p{min-height:0;font-size:16px}.grupo .chip{font-size:14px;padding:6px 11px}.pasos{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){.portada{grid-template-columns:1fr}.p.grande{grid-column:auto;display:flex}.p.grande .img{aspect-ratio:16/10;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.proyectos{grid-template-columns:1fr}.contacto{grid-template-columns:1fr}nav .links{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hoja .rol .cursor{animation:none}}
 </style>
@@ -103,7 +136,7 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
 <body>
 <nav>
   <a class="logo" href="#inicio">marlo<b>.</b>valle</a>
-  <div class="links"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></div>
+  <div class="links"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#tecnologias">Tecnologías</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></div>
   <a class="btn rojo" href="https://wa.me/593983405137">Escríbeme</a>
 </nav>
 
@@ -134,8 +167,9 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
 <section class="band" id="proyectos" style="padding-top:0"><div class="wrap">
   <h2>Proyectos</h2>
   <p class="sub">Algunos son de código abierto y otros son trabajos para clientes: de esos muestro lo que hacen, y el código queda privado.</p>
-  <div class="proyectos">
-    <article class="p grande">
+  <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar proyectos por tecnología"></div>
+  <div class="proyectos" id="listaProyectos">
+    <article class="p grande" id="p-cinta">
       <div class="img"><img src="img/cinta.jpg" alt="Cinta de noche: hoja oscura con texto escrito a máquina" loading="lazy"></div>
       <div class="txt">
         <span class="tipo">Producto propio · App instalable</span>
@@ -145,17 +179,27 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
         <div class="ligas"><a href="https://cinta-32z.pages.dev">Probar la app</a><a href="https://github.com/MarSalvatore28/cinta">Código</a></div>
       </div>
     </article>
-    <article class="p grande">
+    <article class="p grande" id="p-ecval">
       <div class="img"><img src="img/ec-validaciones.jpg" alt="Demo de ec-validaciones validando un RUC" loading="lazy"></div>
       <div class="txt">
         <span class="tipo">Código abierto · Librería</span>
         <h3>ec-validaciones</h3>
         <p>Librería para validar cédula, RUC y clave de acceso de los comprobantes del SRI, generar claves de acceso y calcular el IVA. Sin dependencias, con tipos de TypeScript, pruebas automáticas y CI en GitHub Actions. El algoritmo de la clave se comprobó contra una clave real autorizada por el SRI.</p>
-        <div class="tags"><span>JavaScript</span><span>TypeScript</span><span>node:test</span><span>GitHub Actions</span></div>
+        <div class="tags"><span>JavaScript</span><span>TypeScript</span><span>node:test</span><span>GitHub Actions</span><span>Cloudflare Pages</span></div>
         <div class="ligas"><a href="https://ec-validaciones.pages.dev">Ver la demo</a><a href="https://github.com/MarSalvatore28/ec-validaciones">Código</a></div>
       </div>
     </article>
-    <article class="p">
+    <article class="p" id="p-agenda">
+      <div class="img"><img src="img/agenda.jpg" alt="Agenda: calendario con los días libres y horarios para reservar" loading="lazy"></div>
+      <div class="txt">
+        <span class="tipo">Producto propio · Full stack</span>
+        <h3>Agenda</h3>
+        <p>Reservas de citas en línea para consultorios: el paciente elige servicio, día y hora desde el celular y recibe un código para cancelar. El consultorio tiene un panel con su agenda, estados de asistencia, recordatorios por WhatsApp y bloqueo de horarios. Sin reservas dobles aunque dos personas reserven a la vez.</p>
+        <div class="tags"><span>JavaScript</span><span>Cloudflare Pages</span><span>D1 (SQLite)</span><span>node:test</span><span>GitHub Actions</span></div>
+        <div class="ligas"><a href="https://agenda-29o.pages.dev">Probar la demo</a><a href="https://agenda-29o.pages.dev/admin">Panel</a><a href="https://github.com/MarSalvatore28/agenda">Código</a></div>
+      </div>
+    </article>
+    <article class="p" id="p-tienda">
       <div class="img"><img src="img/tienda-online.jpg" alt="Tienda online de ejemplo con catálogo y carrito" loading="lazy"></div>
       <div class="txt">
         <span class="tipo">Plantilla para pymes</span>
@@ -165,7 +209,7 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
         <div class="ligas"><span class="priv">Código privado · demo bajo pedido</span></div>
       </div>
     </article>
-    <article class="p">
+    <article class="p" id="p-factura">
       <div class="img"><img src="img/factura-sri.jpg" alt="Factura electrónica de prueba generada por el módulo" loading="lazy"></div>
       <div class="txt">
         <span class="tipo">Módulo reutilizable</span>
@@ -175,7 +219,7 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
         <div class="ligas"><span class="priv">Código privado · demo bajo pedido</span></div>
       </div>
     </article>
-    <article class="p">
+    <article class="p" id="p-toner">
       <div class="img"><img src="img/tonerexpress.png" alt="Tienda TonerExpress con su catálogo de productos" loading="lazy"></div>
       <div class="txt">
         <span class="tipo">Proyecto para cliente · En línea</span>
@@ -185,7 +229,7 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
         <div class="ligas"><a href="https://tonerexpress-ec.com">Ver la tienda</a><a href="https://github.com/MarSalvatore28/backToner">Backend</a></div>
       </div>
     </article>
-    <article class="p">
+    <article class="p" id="p-automata">
       <div class="img"><img src="img/automata.png" alt="Flujo de n8n con WhatsApp y un agente de IA" loading="lazy"></div>
       <div class="txt">
         <span class="tipo">Automatización</span>
@@ -195,7 +239,7 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
         <div class="ligas"><span class="priv">Proyectos para clientes · código privado</span></div>
       </div>
     </article>
-    <article class="p">
+    <article class="p" id="p-erpnext">
       <div class="img"><img src="img/erp.png" alt="Módulo SRI dentro de ERPNext" loading="lazy"></div>
       <div class="txt">
         <span class="tipo">ERP</span>
@@ -205,7 +249,7 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
         <div class="ligas"><span class="priv">Código privado</span></div>
       </div>
     </article>
-    <article class="p">
+    <article class="p" id="p-clinica">
       <div class="img sinimg" aria-hidden="true">ERP clínico</div>
       <div class="txt">
         <span class="tipo">Proyecto para cliente · En producción</span>
@@ -215,7 +259,7 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
         <div class="ligas"><span class="priv">Código privado</span></div>
       </div>
     </article>
-    <article class="p">
+    <article class="p" id="p-printflow">
       <div class="img sinimg" aria-hidden="true">PrintFlow</div>
       <div class="txt">
         <span class="tipo">Proyecto en equipo · ESPOL</span>
@@ -251,17 +295,24 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
   </div>
 </div></section>
 
-<section class="band" style="padding-top:0"><div class="wrap">
+<section class="band" id="tecnologias" style="padding-top:0"><div class="wrap">
   <h2>Tecnologías</h2>
-  <p class="sub">Las que uso a diario en proyectos reales.</p>
-  <div class="tec">
-    <div class="t"><b>Frontend</b><span>React, TypeScript, Vite, Tailwind CSS, HTML y CSS</span></div>
-    <div class="t"><b>Backend</b><span>Node.js, Express, Django, .NET, APIs REST, Socket.IO</span></div>
-    <div class="t"><b>Datos</b><span>PostgreSQL, MySQL, SQLite, Supabase, Redis</span></div>
-    <div class="t"><b>Integraciones</b><span>SRI, WhatsApp Business API, Twilio, Datafast, Stripe, ERPNext</span></div>
-    <div class="t"><b>Automatización e IA</b><span>n8n, agentes y chatbots con LLM, web scraping</span></div>
-    <div class="t"><b>Infraestructura</b><span>Docker, GitHub Actions, AWS, Azure, Cloudflare</span></div>
+  <p class="sub">Toca una para ver cómo la uso y en qué proyectos.</p>
+  <div class="explorador">
+    <div class="grupos" id="grupos"></div>
+    <div class="ficha" id="ficha" aria-live="polite">
+      <div class="ficha-cab"><span class="ficha-grupo" id="fichaGrupo"></span><b id="fichaNombre"></b></div>
+      <p id="fichaUso"></p>
+      <div class="ficha-pie" id="fichaProyectos"></div>
+    </div>
   </div>
+</div></section>
+
+<section class="band" id="proceso" style="padding-top:0"><div class="wrap">
+  <h2>Cómo trabajo</h2>
+  <p class="sub">El mismo camino para una página sencilla o para un sistema completo.</p>
+  <ol class="pasos" id="pasos"></ol>
+  <div class="paso-detalle" id="pasoDetalle" aria-live="polite"></div>
 </div></section>
 
 <section class="band" id="contacto" style="padding-top:0"><div class="wrap">
@@ -298,6 +349,117 @@ footer{color:var(--ink2);font-size:14px;text-align:center;padding:30px 16px 40px
     };
     setTimeout(paso, 2600);
   }
+}
+</script>
+<script>
+{
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = s => document.querySelector(s);
+
+  const NOMBRES = {cinta: 'Cinta', ecval: 'ec-validaciones', agenda: 'Agenda', tienda: 'Tienda online', factura: 'Facturación SRI',
+    toner: 'TonerExpress', automata: 'Chatbots n8n', erpnext: 'ERPNext', clinica: 'ERP clínica', printflow: 'PrintFlow'};
+
+  const TEC = [
+    ['Lenguajes y frontend', [
+      ['JavaScript', 'Mi lenguaje de todos los días, en el navegador y en el servidor. Cinta, ec-validaciones y Agenda están hechos con JavaScript puro, sin frameworks ni pasos de compilación.', ['cinta', 'ecval', 'agenda', 'tienda', 'toner', 'printflow']],
+      ['TypeScript', 'Para que el editor avise de los errores antes de ejecutar. ec-validaciones trae sus tipos, así quien la instala ve qué recibe y qué devuelve cada función.', ['ecval']],
+      ['React', 'Frontends de sistemas que la gente usa todo el día: la tienda TonerExpress, el ERP de la clínica y PrintFlow.', ['toner', 'clinica', 'printflow']],
+      ['HTML y CSS', 'Interfaces escritas a mano y pensadas primero para el celular. Los cambios de luz de Cinta, del amanecer a la noche, son solo CSS.', ['cinta', 'agenda']],
+      ['PWA', 'Apps web que se instalan como una app normal y funcionan sin conexión. Cinta guarda lo que escribes en el dispositivo y abre aunque no haya internet.', ['cinta']]
+    ]],
+    ['Backend y datos', [
+      ['Node.js', 'APIs REST para tiendas y sistemas: pedidos, inventario, pagos, reportes y correos automáticos.', ['tienda', 'toner', 'printflow']],
+      ['C# y .NET', 'El módulo de facturación electrónica: arma el XML, lo firma con XAdES, lo envía al SRI y devuelve el PDF. Tiene 79 pruebas automáticas.', ['factura']],
+      ['Python', 'ERPNext está hecho en Python con Frappe; ahí construí el módulo SRI. También lo uso para scripts y para cargar datos.', ['erpnext']],
+      ['PostgreSQL', 'La base del ERP de la clínica y de PrintFlow. En los chatbots guarda conversaciones, horarios y citas.', ['clinica', 'printflow', 'automata']],
+      ['MySQL', 'Catálogo, usuarios, pedidos e inventario de TonerExpress.', ['toner']],
+      ['SQLite y D1', 'Para proyectos que tienen que ser simples de mantener. Agenda usa D1, el SQLite de Cloudflare, y la tienda usa SQLite.', ['agenda', 'tienda']]
+    ]],
+    ['Integraciones', [
+      ['SRI', 'Facturas, notas de crédito y notas de débito autorizadas, en un módulo propio, en ERPNext y en la tienda. Además, una librería abierta que valida cédula, RUC y clave de acceso.', ['factura', 'erpnext', 'tienda', 'ecval']],
+      ['WhatsApp', 'Chatbots que atienden y agendan por WhatsApp. En Agenda, el consultorio manda el recordatorio de la cita con un clic y el mensaje ya escrito.', ['automata', 'agenda']],
+      ['Pagos', 'Cobros con tarjeta por Datafast en TonerExpress; Datafast y Stripe en la suite de chatbots para empresas.', ['toner']]
+    ]],
+    ['Automatización e IA', [
+      ['n8n', 'Flujos que hacen solos el trabajo repetitivo: chatbots de atención, agendamiento con horarios por profesional, scraping para cargar la información de un negocio y alta automática de empresas.', ['automata']],
+      ['IA con LLM', 'Agentes que responden con la información real de cada negocio, consultan horarios libres y dejan la cita agendada.', ['automata']]
+    ]],
+    ['Infraestructura', [
+      ['Git y GitHub Actions', 'Cada cambio corre las pruebas solo. ec-validaciones prueba en tres versiones de Node; PrintFlow además pasa por SonarCloud y se despliega en Azure.', ['ecval', 'agenda', 'printflow']],
+      ['Cloudflare', 'Cinta, Agenda y la demo de ec-validaciones están en Cloudflare Pages. Agenda usa además Functions y D1, sin servidor que mantener.', ['cinta', 'agenda', 'ecval']],
+      ['Docker', 'Cada servicio con su entorno, igual en mi máquina que en producción.', ['clinica', 'printflow']],
+      ['AWS y Azure', 'ERPNext desplegado en AWS Lightsail para un cliente; PrintFlow en Azure con despliegue automático.', ['erpnext', 'printflow']]
+    ]]
+  ];
+
+  // ---- explorador ----
+  const grupos = $('#grupos');
+  let escribiendo = 0;
+  grupos.innerHTML = TEC.map(([g, items], gi) => `<div class="grupo"><h3>${g}</h3><div class="chips">${
+    items.map(([n], ti) => `<button class="chip" data-g="${gi}" data-t="${ti}" aria-pressed="false">${n}</button>`).join('')}</div></div>`).join('');
+
+  function mostrar(gi, ti) {
+    const [g, items] = TEC[gi], [nombre, uso, proyectos] = items[ti];
+    grupos.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.g == gi && c.dataset.t == ti)));
+    $('#fichaGrupo').textContent = g;
+    $('#fichaNombre').textContent = nombre;
+    $('#fichaProyectos').innerHTML = '<span>Dónde:</span>' + proyectos.map(p => `<a href="#p-${p}" data-ir="${p}">${NOMBRES[p]}</a>`).join('');
+    const el = $('#fichaUso'), id = ++escribiendo;
+    if (quieto) { el.textContent = uso; return; }
+    let i = 0;
+    const paso = () => {
+      if (id !== escribiendo) return;
+      i = Math.min(uso.length, i + 3);
+      el.innerHTML = uso.slice(0, i).replace(/&/g, '&amp;').replace(/</g, '&lt;') + '<span class="cursor"></span>';
+      if (i < uso.length) setTimeout(paso, 16);
+    };
+    paso();
+  }
+  grupos.addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) mostrar(c.dataset.g, c.dataset.t); });
+  mostrar(0, 0);
+
+  // ---- filtros de proyectos ----
+  const tarjetas = [...document.querySelectorAll('#listaProyectos .p')];
+  const filtros = [['Todos', null], ['JavaScript', 'JavaScript'], ['React', 'React'], ['Node.js', 'Node.js'], ['SRI', 'SRI'],
+    ['n8n e IA', /n8n|LLM/], ['Cloudflare', 'Cloudflare'], ['PostgreSQL', 'PostgreSQL'], ['Docker', 'Docker']];
+  const coincide = (t, f) => !f || [...t.querySelectorAll('.tags span')].some(s => f instanceof RegExp ? f.test(s.textContent) : s.textContent.includes(f));
+  const barra = $('#filtros');
+  barra.innerHTML = filtros.map(([n, f], i) =>
+    `<button class="chip" data-i="${i}" aria-pressed="${i === 0}">${n}<small>${tarjetas.filter(t => coincide(t, f)).length}</small></button>`).join('');
+  function filtrar(i) {
+    barra.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.i == i)));
+    const f = filtros[i][1];
+    tarjetas.forEach(t => t.classList.toggle('oculto', !coincide(t, f)));
+  }
+  barra.addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) filtrar(Number(c.dataset.i)); });
+
+  // Desde la ficha: lleva a la tarjeta del proyecto y la resalta
+  $('#fichaProyectos').addEventListener('click', e => {
+    const a = e.target.closest('[data-ir]'); if (!a) return;
+    e.preventDefault();
+    const t = document.getElementById('p-' + a.dataset.ir);
+    if (t.classList.contains('oculto')) filtrar(0);
+    t.scrollIntoView({behavior: quieto ? 'auto' : 'smooth', block: 'center'});
+    t.classList.remove('destello'); void t.offsetWidth; t.classList.add('destello');
+  });
+
+  // ---- cómo trabajo ----
+  const PASOS = [
+    ['Escucho', 'Una conversación para entender el negocio: qué se hace hoy a mano, qué molesta y qué debería pasar solo. Salgo con una lista clara de lo que hace falta y de lo que no.', 'Agenda', 'Antes de programar definí lo que necesita un consultorio: servicios con su duración, horario de mañana y tarde, bloqueos y cancelar sin crear cuenta.'],
+    ['Propongo', 'Alcance, precio y fechas por escrito, por etapas. Si ayuda a decidir, un prototipo navegable antes de programar.', 'Tienda online', 'La base ya existe y cada tienda se configura desde el panel, así la propuesta se enfoca en lo que cambia para cada cliente.'],
+    ['Construyo', 'Avances cada semana en un enlace que se abre desde el celular. Todo en Git desde el primer día, para que nada se pierda y cada cambio tenga su historia.', 'Cinta', 'Cada ajuste de luz, sonido y papel se probó en el celular antes de seguir.'],
+    ['Pruebo', 'Pruebas automáticas en lo que no puede fallar: cálculos, facturas, horarios, pagos. Corren solas cada vez que cambio algo.', 'Facturación SRI', '79 pruebas automáticas; ec-validaciones y Agenda prueban en cada cambio con GitHub Actions.'],
+    ['Publico y acompaño', 'Despliegue, dominio, capacitación y soporte. Entrego el código documentado y sigo disponible para mejoras.', 'ERP para clínica', 'En producción y en uso diario; me encargo de su mantenimiento.']
+  ];
+  const lista = $('#pasos');
+  lista.innerHTML = PASOS.map(([t], i) => `<li><button data-i="${i}" aria-pressed="${i === 0}"><span>0${i + 1}</span>${t}</button></li>`).join('');
+  function paso(i) {
+    lista.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.i == i)));
+    const [, texto, ej, ejTexto] = PASOS[i];
+    $('#pasoDetalle').innerHTML = `<p>${texto}</p><div class="ejemplo"><b>Ejemplo: ${ej}</b>${ejTexto}</div>`;
+  }
+  lista.addEventListener('click', e => { const b = e.target.closest('button'); if (b) paso(Number(b.dataset.i)); });
+  paso(0);
 }
 </script>
 </body>
