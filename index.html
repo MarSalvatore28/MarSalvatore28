@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Marlo Valle · Desarrollador full stack</title>
-<meta name="description" content="Marlo Valle, desarrollador full stack en Guayaquil: páginas web, tiendas online, facturación electrónica del SRI, chatbots y automatización.">
+<title data-en="Marlo Valle · Full stack developer">Marlo Valle · Desarrollador full stack</title>
+<meta name="description" content="Marlo Valle, desarrollador full stack en Guayaquil: páginas web, tiendas online, facturación electrónica del SRI, chatbots y automatización." data-en-content="Marlo Valle, full stack developer in Guayaquil, Ecuador: websites, online stores, electronic invoicing for Ecuador's tax authority (SRI), chatbots and automation.">
 <link rel="canonical" href="https://marsalvatore28.github.io/MarSalvatore28/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_EC">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Marlo Valle">
 <meta property="og:url" content="https://marsalvatore28.github.io/MarSalvatore28/">
 <meta property="og:title" content="Marlo Valle · Desarrollador full stack">
@@ -64,6 +65,12 @@ button{font:inherit;color:inherit}
 .barra nav a:hover{color:var(--ink)}
 .escribeme{font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px;padding-right:0}
 .escribeme:hover{color:#fff}
+.idioma{display:flex;align-items:center;font:400 var(--s) var(--mono);color:var(--ink2)}
+.idioma button{background:none;border:0;cursor:pointer;font:inherit;color:var(--ink2);min-height:44px;padding:0 6px;position:relative}
+.idioma button:hover{color:var(--ink)}
+.idioma button[aria-pressed="true"]{color:var(--ink);font-weight:700}
+.idioma button[aria-pressed="true"]::after{content:"";position:absolute;left:6px;right:6px;bottom:10px;height:2px;background:var(--red)}
+.idioma span{opacity:.6}
 
 .portada{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);grid-template-rows:auto 1fr;gap:0 clamp(40px,6vw,96px);align-items:start;padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(80px,9vw,128px)}
 .hoja{background:linear-gradient(100deg,#f7f2e7,var(--paper) 45%,var(--paper2));color:var(--tinta);font-family:var(--mono);padding:clamp(32px,5.5vw,72px) clamp(24px,5vw,64px) clamp(24px,3vw,36px);box-shadow:0 60px 90px -50px rgba(0,0,0,.95)}
@@ -285,8 +292,9 @@ button{font:inherit;color:inherit}
 <header class="barra">
   <div class="wrap">
     <a class="logo" href="#inicio">marlo<b>.</b>valle</a>
-    <nav aria-label="Secciones"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#experiencia">Experiencia</a><a href="#tecnologias">Tecnologías</a><a href="#contacto">Contacto</a></nav>
-    <a class="escribeme" href="https://wa.me/593983405137">Escríbeme</a>
+    <nav aria-label="Secciones" data-en-aria-label="Sections"><a href="#proyectos" data-en="Projects">Proyectos</a><a href="#servicios" data-en="Services">Servicios</a><a href="#experiencia" data-en="Experience">Experiencia</a><a href="#tecnologias" data-en="Technologies">Tecnologías</a><a href="#contacto" data-en="Contact">Contacto</a></nav>
+    <div class="idioma" role="group" aria-label="Idioma" data-en-aria-label="Language"><button type="button" data-idioma="es" lang="es" aria-label="Español" aria-pressed="true">ES</button><span aria-hidden="true">/</span><button type="button" data-idioma="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div>
+    <a class="escribeme" href="https://wa.me/593983405137" data-en="Message me">Escríbeme</a>
   </div>
 </header>
 
@@ -296,155 +304,155 @@ button{font:inherit;color:inherit}
     <div class="hoja">
       <h1>Marlo<br>Valle</h1>
       <div class="cuerpo">
-        <p>Hago productos completos para negocios: la base de datos, la API, la interfaz y la puesta en producción. Y después me quedo para mantenerlos.</p>
-        <p>Trabajo con lo que se necesita en Ecuador: facturación electrónica del SRI, pagos locales, pedidos por WhatsApp y sistemas que el dueño puede manejar solo.</p>
+        <p data-en="I build complete products for businesses: the database, the API, the interface and the deployment. And then I stay on to maintain them.">Hago productos completos para negocios: la base de datos, la API, la interfaz y la puesta en producción. Y después me quedo para mantenerlos.</p>
+        <p data-en="I work with what businesses in Ecuador need: electronic invoicing with the SRI (Ecuador's tax authority), local payments, orders over WhatsApp and systems the owner can run on their own.">Trabajo con lo que se necesita en Ecuador: facturación electrónica del SRI, pagos locales, pedidos por WhatsApp y sistemas que el dueño puede manejar solo.</p>
       </div>
-      <p class="rol"><span class="sr">Desarrollador full stack en Guayaquil.</span><span aria-hidden="true"><span id="rol">Desarrollador full stack en Guayaquil.</span><span class="cursor" id="cursorRol"></span><span class="falta" id="rolFalta"></span></span></p>
+      <p class="rol"><span class="sr" data-en="Full stack developer in Guayaquil.">Desarrollador full stack en Guayaquil.</span><span aria-hidden="true"><span id="rol">Desarrollador full stack en Guayaquil.</span><span class="cursor" id="cursorRol"></span><span class="falta" id="rolFalta"></span></span></p>
     </div>
     <div class="riel" id="rielPortada" aria-hidden="true"></div>
   </div>
   <dl class="datos">
-    <div><dt>Desde 2024</dt><dd>construyendo sistemas que hoy están en producción</dd></div>
-    <div><dt>Facturación SRI</dt><dd>firma electrónica, autorización y RIDE, integrada a tiendas y ERP</dd></div>
-    <div><dt>Chatbots y n8n</dt><dd>atención y agendamiento por WhatsApp con IA</dd></div>
-    <div><dt>ESPOL</dt><dd>Ingeniería en Ciencias de la Computación, 7.º semestre</dd></div>
+    <div><dt data-en="Since 2024">Desde 2024</dt><dd data-en="building systems that are in production today">construyendo sistemas que hoy están en producción</dd></div>
+    <div><dt data-en="SRI invoicing">Facturación SRI</dt><dd data-en="digital signature, authorization and RIDE (the printable invoice), built into stores and ERPs">firma electrónica, autorización y RIDE, integrada a tiendas y ERP</dd></div>
+    <div><dt data-en="Chatbots and n8n">Chatbots y n8n</dt><dd data-en="customer service and scheduling over WhatsApp with AI">atención y agendamiento por WhatsApp con IA</dd></div>
+    <div><dt>ESPOL</dt><dd data-en="Computer Science Engineering, 7th semester">Ingeniería en Ciencias de la Computación, 7.º semestre</dd></div>
   </dl>
   <div class="acciones">
-    <a class="boton" href="#proyectos">Ver proyectos</a>
-    <a class="enlace" href="cv/Marlo-Valle-CV.pdf" download>Descargar CV</a>
+    <a class="boton" href="#proyectos" data-en="See projects">Ver proyectos</a>
+    <a class="enlace" href="cv/Marlo-Valle-CV.pdf" download data-en="Download CV">Descargar CV</a>
     <a class="enlace" href="https://github.com/MarSalvatore28">GitHub</a>
   </div>
 </section>
 
 <section class="band" id="proyectos" style="padding-top:0"><div class="wrap">
   <header class="cab">
-    <h2>Proyectos</h2>
-    <p>Algunos son de código abierto y otros son trabajos para clientes: de esos muestro lo que hacen, y el código queda privado.</p>
+    <h2 data-en="Projects">Proyectos</h2>
+    <p data-en="Some are open source and others are client work: for those I show what they do, and the code stays private.">Algunos son de código abierto y otros son trabajos para clientes: de esos muestro lo que hacen, y el código queda privado.</p>
   </header>
-  <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar proyectos por tecnología"></div>
+  <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar proyectos por tecnología" data-en-aria-label="Filter projects by technology"></div>
   <div id="listaProyectos">
     <div class="piezas" data-grupo>
       <article class="p pieza principal" id="p-cinta">
-        <figure class="foto"><img src="img/cinta.jpg" alt="Cinta de noche: hoja oscura con texto escrito a máquina" width="1200" height="750"></figure>
+        <figure class="foto"><img src="img/cinta.jpg" alt="Cinta de noche: hoja oscura con texto escrito a máquina" data-en-alt="Cinta at night: a dark page with typewritten text" width="1200" height="750"></figure>
         <div class="txt">
-          <div><p class="tipo">Producto propio · App instalable</p><h3>Cinta</h3></div>
-          <p class="desc">Una máquina de escribir en el navegador: escribes sobre el cabezal y, al pulsar Enter, la línea queda impresa. Luz que cambia con la hora del día, sonido sintetizado, tintas a elección, sprints, ideas para empezar y arrancar la hoja. Funciona sin conexión y se instala en el celular y la computadora.</p>
+          <div><p class="tipo" data-en="Own product · Installable app">Producto propio · App instalable</p><h3>Cinta</h3></div>
+          <p class="desc" data-en="A typewriter in the browser: you type on the carriage and, when you press Enter, the line gets printed. Light that changes with the time of day, synthesized sound, a choice of inks, sprints, prompts to get started and tearing out the page. Works offline and installs on phones and computers.">Una máquina de escribir en el navegador: escribes sobre el cabezal y, al pulsar Enter, la línea queda impresa. Luz que cambia con la hora del día, sonido sintetizado, tintas a elección, sprints, ideas para empezar y arrancar la hoja. Funciona sin conexión y se instala en el celular y la computadora.</p>
           <div>
             <p class="tags"><span>JavaScript</span><span>PWA</span><span>Service Worker</span><span>Web Audio</span><span>Cloudflare Pages</span></p>
-            <p class="ligas"><a href="https://cinta-32z.pages.dev">Probar la app</a><a href="https://github.com/MarSalvatore28/cinta">Código</a></p>
+            <p class="ligas"><a href="https://cinta-32z.pages.dev" data-en="Try the app">Probar la app</a><a href="https://github.com/MarSalvatore28/cinta" data-en="Code">Código</a></p>
           </div>
         </div>
       </article>
       <article class="p pieza" id="p-conciliacion">
-        <figure class="foto"><img src="img/conciliacion.jpg" alt="Estado de conciliación con los saldos del banco y de libros, que cuadran" width="960" height="600" loading="lazy"></figure>
+        <figure class="foto"><img src="img/conciliacion.jpg" alt="Estado de conciliación con los saldos del banco y de libros, que cuadran" data-en-alt="Reconciliation statement with matching bank and book balances" width="960" height="600" loading="lazy"></figure>
         <div class="txt">
-          <p class="tipo">Producto propio · Contabilidad</p>
-          <h3>Conciliación bancaria</h3>
-          <p class="desc">Cruza el extracto del banco con el mayor contable y empareja los movimientos por referencia, por monto y en grupos. Explica cada pendiente y arma el estado de conciliación. Corre en el navegador: los archivos no se suben a ningún servidor.</p>
+          <p class="tipo" data-en="Own product · Accounting">Producto propio · Contabilidad</p>
+          <h3 data-en="Conciliación">Conciliación bancaria</h3>
+          <p class="desc" data-en="Bank reconciliation: it cross-checks the bank statement against the general ledger and matches transactions by reference, by amount and in groups. It explains every outstanding item and builds the reconciliation statement. It runs in the browser, so files are never uploaded to a server.">Cruza el extracto del banco con el mayor contable y empareja los movimientos por referencia, por monto y en grupos. Explica cada pendiente y arma el estado de conciliación. Corre en el navegador: los archivos no se suben a ningún servidor.</p>
           <p class="tags"><span>JavaScript</span><span>Cloudflare Pages</span></p>
-          <p class="ligas"><a href="https://conciliacion.pages.dev">Probar la demo</a><a href="https://github.com/MarSalvatore28/conciliacion">Código</a></p>
+          <p class="ligas"><a href="https://conciliacion.pages.dev" data-en="Try the demo">Probar la demo</a><a href="https://github.com/MarSalvatore28/conciliacion" data-en="Code">Código</a></p>
         </div>
       </article>
       <article class="p pieza" id="p-agenda">
-        <figure class="foto"><img src="img/agenda.jpg" alt="Agenda: calendario con los días libres y horarios para reservar" width="960" height="600" loading="lazy"></figure>
+        <figure class="foto"><img src="img/agenda.jpg" alt="Agenda: calendario con los días libres y horarios para reservar" data-en-alt="Agenda: calendar showing open days and time slots to book" width="960" height="600" loading="lazy"></figure>
         <div class="txt">
-          <p class="tipo">Producto propio · Full stack</p>
+          <p class="tipo" data-en="Own product · Full stack">Producto propio · Full stack</p>
           <h3>Agenda</h3>
-          <p class="desc">Reservas de citas para consultorios: el paciente elige servicio, día y hora desde el celular y recibe un código para cancelar. El consultorio tiene un panel con su agenda, asistencia, recordatorios por WhatsApp y bloqueo de horarios. Sin reservas dobles aunque dos personas reserven a la vez.</p>
+          <p class="desc" data-en="Appointment booking for medical practices: the patient picks a service, day and time on their phone and gets a code to cancel. The practice has a dashboard with its schedule, attendance, WhatsApp reminders and time blocking. No double bookings, even if two people book at the same time.">Reservas de citas para consultorios: el paciente elige servicio, día y hora desde el celular y recibe un código para cancelar. El consultorio tiene un panel con su agenda, asistencia, recordatorios por WhatsApp y bloqueo de horarios. Sin reservas dobles aunque dos personas reserven a la vez.</p>
           <p class="tags"><span>JavaScript</span><span>Cloudflare Pages</span><span>D1 (SQLite)</span><span>node:test</span><span>GitHub Actions</span></p>
-          <p class="ligas"><a href="https://agenda-29o.pages.dev">Probar la demo</a><a href="https://agenda-29o.pages.dev/admin">Panel</a><a href="https://github.com/MarSalvatore28/agenda">Código</a></p>
+          <p class="ligas"><a href="https://agenda-29o.pages.dev" data-en="Try the demo">Probar la demo</a><a href="https://agenda-29o.pages.dev/admin" data-en="Dashboard">Panel</a><a href="https://github.com/MarSalvatore28/agenda" data-en="Code">Código</a></p>
         </div>
       </article>
       <article class="p pieza" id="p-ecval">
-        <figure class="foto"><img src="img/ec-validaciones.jpg" alt="Demo de ec-validaciones revisando una clave de acceso del SRI" width="1200" height="750" loading="lazy"></figure>
+        <figure class="foto"><img src="img/ec-validaciones.jpg" alt="Demo de ec-validaciones revisando una clave de acceso del SRI" data-en-alt="ec-validaciones demo checking an SRI access key" width="1200" height="750" loading="lazy"></figure>
         <div class="txt">
-          <p class="tipo">Código abierto · Librería</p>
+          <p class="tipo" data-en="Open source · Library">Código abierto · Librería</p>
           <h3>ec-validaciones</h3>
-          <p class="desc">Valida cédula, RUC y clave de acceso de los comprobantes del SRI, genera claves de acceso y calcula el IVA. Sin dependencias, con tipos de TypeScript, pruebas automáticas y CI. El algoritmo de la clave se comprobó contra una clave real autorizada por el SRI.</p>
+          <p class="desc" data-en="Validates the cédula (Ecuadorian national ID), the RUC (tax ID) and the access key of SRI electronic receipts, generates access keys and calculates VAT. No dependencies, with TypeScript types, automated tests and CI. The key algorithm was checked against a real key authorized by the SRI.">Valida cédula, RUC y clave de acceso de los comprobantes del SRI, genera claves de acceso y calcula el IVA. Sin dependencias, con tipos de TypeScript, pruebas automáticas y CI. El algoritmo de la clave se comprobó contra una clave real autorizada por el SRI.</p>
           <p class="tags"><span>JavaScript</span><span>TypeScript</span><span>node:test</span><span>GitHub Actions</span><span>Cloudflare Pages</span></p>
-          <p class="ligas"><a href="https://ec-validaciones.pages.dev">Ver la demo</a><a href="https://github.com/MarSalvatore28/ec-validaciones">Código</a></p>
+          <p class="ligas"><a href="https://ec-validaciones.pages.dev" data-en="See the demo">Ver la demo</a><a href="https://github.com/MarSalvatore28/ec-validaciones" data-en="Code">Código</a></p>
         </div>
       </article>
       <article class="p pieza" id="p-teleconsulta">
-        <figure class="foto"><img src="img/teleconsulta.jpg" alt="Videollamada de teleconsulta con el panel de notas de la consulta abierto" width="960" height="600" loading="lazy"></figure>
+        <figure class="foto"><img src="img/teleconsulta.jpg" alt="Videollamada de teleconsulta con el panel de notas de la consulta abierto" data-en-alt="Teleconsulta video call with the visit notes panel open" width="960" height="600" loading="lazy"></figure>
         <div class="txt">
-          <p class="tipo">Producto propio · Tiempo real</p>
+          <p class="tipo" data-en="Own product · Real time">Producto propio · Tiempo real</p>
           <h3>Teleconsulta</h3>
-          <p class="desc">Videoconsulta médica en el navegador, sin instalar nada: el médico crea la consulta y manda el enlace, el paciente prueba cámara y micrófono y espera en una sala hasta que lo admiten. Llamada con chat, pantalla compartida y notas de la consulta en forma de ficha.</p>
+          <p class="desc" data-en="Medical video visits in the browser, with nothing to install: the doctor creates the visit and sends the link, and the patient tests their camera and microphone and waits in a waiting room until they are let in. The call has chat, screen sharing and visit notes laid out like a patient chart.">Videoconsulta médica en el navegador, sin instalar nada: el médico crea la consulta y manda el enlace, el paciente prueba cámara y micrófono y espera en una sala hasta que lo admiten. Llamada con chat, pantalla compartida y notas de la consulta en forma de ficha.</p>
           <p class="tags"><span>WebRTC</span><span>Node.js</span><span>Express</span><span>WebSocket</span><span>node:test</span></p>
-          <p class="ligas"><a href="https://68-211-145-136.sslip.io">Probar la demo</a><a href="https://github.com/MarSalvatore28/teleconsulta">Código</a></p>
+          <p class="ligas"><a href="https://68-211-145-136.sslip.io" data-en="Try the demo">Probar la demo</a><a href="https://github.com/MarSalvatore28/teleconsulta" data-en="Code">Código</a></p>
         </div>
       </article>
     </div>
 
     <div class="mas" data-grupo>
-      <h3 class="tramo-tit">Más trabajos</h3>
+      <h3 class="tramo-tit" data-en="More work">Más trabajos</h3>
       <div class="obras" data-grupo>
         <article class="p obra ancha" id="p-toner">
-          <figure class="foto"><img src="img/tonerexpress.png" alt="Tienda TonerExpress con su catálogo de productos" width="1366" height="635" loading="lazy"></figure>
+          <figure class="foto"><img src="img/tonerexpress.png" alt="Tienda TonerExpress con su catálogo de productos" data-en-alt="TonerExpress store with its product catalog" width="1366" height="635" loading="lazy"></figure>
           <div class="txt">
-            <p class="tipo">Proyecto para cliente · En línea</p>
+            <p class="tipo" data-en="Client project · Live">Proyecto para cliente · En línea</p>
             <h4>TonerExpress</h4>
-            <p class="desc">E-commerce de suministros de impresión con cuentas verificadas por correo, roles y permisos, catálogo por marca y modelo, carrito, pagos con tarjeta por Datafast, pedidos e inventario.</p>
+            <p class="desc" data-en="Online store for printing supplies with email-verified accounts, roles and permissions, a catalog by brand and model, cart, card payments through Datafast, orders and inventory.">E-commerce de suministros de impresión con cuentas verificadas por correo, roles y permisos, catálogo por marca y modelo, carrito, pagos con tarjeta por Datafast, pedidos e inventario.</p>
             <p class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MySQL</span><span>Datafast</span></p>
-            <p class="ligas"><a href="https://tonerexpress-ec.com">Ver la tienda</a><a href="https://github.com/MarSalvatore28/backToner">Backend</a></p>
+            <p class="ligas"><a href="https://tonerexpress-ec.com" data-en="Visit the store">Ver la tienda</a><a href="https://github.com/MarSalvatore28/backToner">Backend</a></p>
           </div>
         </article>
         <article class="p obra" id="p-tienda">
-          <figure class="foto"><img src="img/tienda-online.jpg" alt="Tienda online de ejemplo con catálogo y carrito" width="1200" height="843" loading="lazy"></figure>
+          <figure class="foto"><img src="img/tienda-online.jpg" alt="Tienda online de ejemplo con catálogo y carrito" data-en-alt="Sample online store with catalog and cart" width="1200" height="843" loading="lazy"></figure>
           <div class="txt">
-            <p class="tipo">Plantilla para pymes</p>
-            <h4>Tienda online con factura SRI</h4>
-            <p class="desc">Catálogo con variantes, carrito con cupones, proforma en PDF, pagos, inventario, reportes y factura electrónica autorizada. Con el RUC del cliente, sus datos se llenan solos. Cada tienda nueva se configura desde el panel.</p>
+            <p class="tipo" data-en="Template for small businesses">Plantilla para pymes</p>
+            <h4 data-en="Online store with SRI invoicing">Tienda online con factura SRI</h4>
+            <p class="desc" data-en="Catalog with variants, cart with coupons, PDF quotes, payments, inventory, reports and authorized electronic invoices. Enter the customer's RUC and their details fill in automatically. Each new store is set up from the dashboard.">Catálogo con variantes, carrito con cupones, proforma en PDF, pagos, inventario, reportes y factura electrónica autorizada. Con el RUC del cliente, sus datos se llenan solos. Cada tienda nueva se configura desde el panel.</p>
             <p class="tags"><span>Node.js</span><span>Express</span><span>SQLite</span><span>SRI</span></p>
-            <p class="ligas"><span class="priv">Código privado · demo bajo pedido</span></p>
+            <p class="ligas"><span class="priv" data-en="Private code · demo on request">Código privado · demo bajo pedido</span></p>
           </div>
         </article>
         <article class="p obra" id="p-factura">
-          <figure class="foto"><img src="img/factura-sri.jpg" alt="Factura electrónica de prueba generada por el módulo" width="900" height="1272" loading="lazy"></figure>
+          <figure class="foto"><img src="img/factura-sri.jpg" alt="Factura electrónica de prueba generada por el módulo" data-en-alt="Test electronic invoice generated by the module" width="900" height="1272" loading="lazy"></figure>
           <div class="txt">
-            <p class="tipo">Módulo reutilizable</p>
-            <h4>Facturación electrónica SRI</h4>
-            <p class="desc">API que recibe el cliente y los productos y devuelve la factura firmada y autorizada por el SRI, con su PDF y XML. Se conecta con WooCommerce, PHP, Node, Python o .NET. Notas de crédito, envío por correo y 79 pruebas automáticas.</p>
+            <p class="tipo" data-en="Reusable module">Módulo reutilizable</p>
+            <h4 data-en="SRI electronic invoicing">Facturación electrónica SRI</h4>
+            <p class="desc" data-en="An API that takes the customer and the products and returns the invoice signed and authorized by the SRI, with its PDF and XML. It connects to WooCommerce, PHP, Node, Python or .NET. Credit notes, email delivery and 79 automated tests.">API que recibe el cliente y los productos y devuelve la factura firmada y autorizada por el SRI, con su PDF y XML. Se conecta con WooCommerce, PHP, Node, Python o .NET. Notas de crédito, envío por correo y 79 pruebas automáticas.</p>
             <p class="tags"><span>C#</span><span>.NET</span><span>XAdES</span><span>SRI</span></p>
-            <p class="ligas"><span class="priv">Código privado · demo bajo pedido</span></p>
+            <p class="ligas"><span class="priv" data-en="Private code · demo on request">Código privado · demo bajo pedido</span></p>
           </div>
         </article>
         <article class="p obra" id="p-automata">
-          <figure class="foto"><img src="img/automata.png" alt="Flujo de n8n con WhatsApp y un agente de IA" width="1300" height="537" loading="lazy"></figure>
+          <figure class="foto"><img src="img/automata.png" alt="Flujo de n8n con WhatsApp y un agente de IA" data-en-alt="n8n workflow with WhatsApp and an AI agent" width="1300" height="537" loading="lazy"></figure>
           <div class="txt">
-            <p class="tipo">Automatización</p>
-            <h4>Chatbots y flujos con n8n</h4>
-            <p class="desc">Chatbots de atención y agendamiento por WhatsApp, con horarios por profesional y excepciones; scraping para cargar la información de cada negocio y alta automática de empresas. Plantillas propias publicadas con revisión automática: agenda con IA conectada a Agenda, recordatorios y consulta de comprobantes en el SRI.</p>
+            <p class="tipo" data-en="Automation">Automatización</p>
+            <h4 data-en="Chatbots and n8n workflows">Chatbots y flujos con n8n</h4>
+            <p class="desc" data-en="WhatsApp chatbots for customer service and scheduling, with hours per professional and exceptions; scraping to load each business's information and automatic company sign-up. My own templates, published with automated checks: AI scheduling connected to Agenda, reminders and SRI receipt lookup.">Chatbots de atención y agendamiento por WhatsApp, con horarios por profesional y excepciones; scraping para cargar la información de cada negocio y alta automática de empresas. Plantillas propias publicadas con revisión automática: agenda con IA conectada a Agenda, recordatorios y consulta de comprobantes en el SRI.</p>
             <p class="tags"><span>n8n</span><span>WhatsApp Business API</span><span>LLM</span><span>PostgreSQL</span></p>
-            <p class="ligas"><a href="https://github.com/MarSalvatore28/automataSalvatore-s/tree/main/n8n">Plantillas abiertas</a><span class="priv">Los flujos de clientes son privados</span></p>
+            <p class="ligas"><a href="https://github.com/MarSalvatore28/automataSalvatore-s/tree/main/n8n" data-en="Open templates">Plantillas abiertas</a><span class="priv" data-en="Client workflows are private">Los flujos de clientes son privados</span></p>
           </div>
         </article>
         <article class="p obra" id="p-erpnext">
-          <figure class="foto"><img src="img/erp.png" alt="Módulo SRI dentro de ERPNext" width="1365" height="632" loading="lazy"></figure>
+          <figure class="foto"><img src="img/erp.png" alt="Módulo SRI dentro de ERPNext" data-en-alt="SRI module inside ERPNext" width="1365" height="632" loading="lazy"></figure>
           <div class="txt">
             <p class="tipo">ERP</p>
-            <h4>ERPNext con facturación SRI</h4>
-            <p class="desc">Módulo de facturación, notas de crédito y notas de débito electrónicas del SRI dentro de ERPNext, desplegado en AWS Lightsail para un cliente.</p>
+            <h4 data-en="ERPNext with SRI invoicing">ERPNext con facturación SRI</h4>
+            <p class="desc" data-en="Module for SRI electronic invoices, credit notes and debit notes inside ERPNext, deployed on AWS Lightsail for a client.">Módulo de facturación, notas de crédito y notas de débito electrónicas del SRI dentro de ERPNext, desplegado en AWS Lightsail para un cliente.</p>
             <p class="tags"><span>ERPNext</span><span>Frappe</span><span>Python</span><span>AWS</span></p>
-            <p class="ligas"><span class="priv">Código privado</span></p>
+            <p class="ligas"><span class="priv" data-en="Private code">Código privado</span></p>
           </div>
         </article>
       </div>
       <div class="filas" data-grupo>
         <article class="p fila" id="p-autoalojado">
-          <div><p class="tipo">Código abierto · Infraestructura</p><h4>Autoalojado</h4></div>
-          <p class="desc">Scripts para publicar apps Node en un VPS propio: prepara el servidor, crea el sitio en nginx con HTTPS, despliega por releases con prueba de salud y vuelve al anterior si algo falla. Postgres en Docker con respaldos diarios y 104 pruebas.</p>
-          <div><p class="tags"><span>Bash</span><span>nginx</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span></p><p class="ligas"><a href="https://github.com/MarSalvatore28/autoalojado">Código y guía</a></p></div>
+          <div><p class="tipo" data-en="Open source · Infrastructure">Código abierto · Infraestructura</p><h4>Autoalojado</h4></div>
+          <p class="desc" data-en="Scripts to run Node apps on your own VPS: they set up the server, create the nginx site with HTTPS, deploy by releases with a health check and roll back to the previous release if something fails. Postgres in Docker with daily backups, and 104 tests.">Scripts para publicar apps Node en un VPS propio: prepara el servidor, crea el sitio en nginx con HTTPS, despliega por releases con prueba de salud y vuelve al anterior si algo falla. Postgres en Docker con respaldos diarios y 104 pruebas.</p>
+          <div><p class="tags"><span>Bash</span><span>nginx</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span></p><p class="ligas"><a href="https://github.com/MarSalvatore28/autoalojado" data-en="Code and guide">Código y guía</a></p></div>
         </article>
         <article class="p fila" id="p-clinica">
-          <div><p class="tipo">Proyecto para cliente · En producción</p><h4>ERP para clínica odontológica</h4></div>
-          <p class="desc">Sistema a medida, en uso diario, con 6 módulos: pacientes, citas, tratamientos, facturación, abonos e inventario, sobre una sola base de datos. Me encargo también de su mantenimiento.</p>
-          <div><p class="tags"><span>React</span><span>PostgreSQL</span><span>Docker</span></p><p class="ligas"><span class="priv">Código privado</span></p></div>
+          <div><p class="tipo" data-en="Client project · In production">Proyecto para cliente · En producción</p><h4 data-en="ERP for a dental clinic">ERP para clínica odontológica</h4></div>
+          <p class="desc" data-en="A custom system in daily use, with 6 modules: patients, appointments, treatments, billing, partial payments and inventory, all on a single database. I also take care of its maintenance.">Sistema a medida, en uso diario, con 6 módulos: pacientes, citas, tratamientos, facturación, abonos e inventario, sobre una sola base de datos. Me encargo también de su mantenimiento.</p>
+          <div><p class="tags"><span>React</span><span>PostgreSQL</span><span>Docker</span></p><p class="ligas"><span class="priv" data-en="Private code">Código privado</span></p></div>
         </article>
         <article class="p fila" id="p-printflow">
-          <div><p class="tipo">Proyecto en equipo · ESPOL</p><h4>PrintFlow</h4></div>
-          <p class="desc">Recibe por correo los contadores de las impresoras, valida las lecturas y calcula la facturación mensual. Fui Scrum Master: CI con GitHub Actions y SonarCloud, y despliegue automático en Azure.</p>
+          <div><p class="tipo" data-en="Team project · ESPOL">Proyecto en equipo · ESPOL</p><h4>PrintFlow</h4></div>
+          <p class="desc" data-en="Receives printer meter readings by email, validates them and calculates the monthly billing. I was the Scrum Master: CI with GitHub Actions and SonarCloud, and automatic deployment to Azure.">Recibe por correo los contadores de las impresoras, valida las lecturas y calcula la facturación mensual. Fui Scrum Master: CI con GitHub Actions y SonarCloud, y despliegue automático en Azure.</p>
           <div><p class="tags"><span>Node.js</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>Azure</span></p><p class="ligas"><a href="https://github.com/MarSalvatore28/SE2-4-Printflow">Backend</a><a href="https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend">Frontend</a></p></div>
         </article>
       </div>
@@ -454,35 +462,35 @@ button{font:inherit;color:inherit}
 
 <section class="band papel" id="servicios"><div class="wrap servicios">
   <header>
-    <h2>Qué puedo hacer por tu negocio</h2>
-    <p>Desde una página para que te encuentren hasta el sistema con el que trabajas todos los días.</p>
+    <h2 data-en="What I can do for your business">Qué puedo hacer por tu negocio</h2>
+    <p data-en="From a website so people can find you to the system you work with every day.">Desde una página para que te encuentren hasta el sistema con el que trabajas todos los días.</p>
   </header>
   <dl class="lista-s">
-    <div><dt>Página web</dt><dd>Diseño a medida, adaptada al celular, con ubicación, galería y botón de WhatsApp.</dd></div>
-    <div><dt>Tienda online</dt><dd>Catálogo, carrito, pagos, inventario y panel para manejarla sin programador.</dd></div>
-    <div><dt>Factura electrónica</dt><dd>Facturas autorizadas por el SRI, integradas a tu tienda o a tu sistema actual.</dd></div>
-    <div><dt>Chatbots y automatización</dt><dd>Atención y citas por WhatsApp, y flujos que conectan tus herramientas.</dd></div>
-    <div><dt>Sistemas a medida</dt><dd>ERP, inventario, citas, reportes y paneles de control.</dd></div>
+    <div><dt data-en="Website">Página web</dt><dd data-en="Custom design that works on phones, with your location, a gallery and a WhatsApp button.">Diseño a medida, adaptada al celular, con ubicación, galería y botón de WhatsApp.</dd></div>
+    <div><dt data-en="Online store">Tienda online</dt><dd data-en="Catalog, cart, payments, inventory and a dashboard to run it without a developer.">Catálogo, carrito, pagos, inventario y panel para manejarla sin programador.</dd></div>
+    <div><dt data-en="Electronic invoicing">Factura electrónica</dt><dd data-en="Invoices authorized by the SRI, connected to your store or your current system.">Facturas autorizadas por el SRI, integradas a tu tienda o a tu sistema actual.</dd></div>
+    <div><dt data-en="Chatbots and automation">Chatbots y automatización</dt><dd data-en="Customer service and appointments over WhatsApp, and workflows that connect your tools.">Atención y citas por WhatsApp, y flujos que conectan tus herramientas.</dd></div>
+    <div><dt data-en="Custom systems">Sistemas a medida</dt><dd data-en="ERP, inventory, appointments, reports and dashboards.">ERP, inventario, citas, reportes y paneles de control.</dd></div>
   </dl>
 </div></section>
 
 <section class="band" id="experiencia"><div class="wrap">
   <header class="cab">
-    <h2>Experiencia</h2>
-    <p>El detalle completo está en mi <a href="cv/Marlo-Valle-CV.pdf" download>CV</a>.</p>
+    <h2 data-en="Experience">Experiencia</h2>
+    <p><span data-en="The full details are in my">El detalle completo está en mi</span> <a href="cv/Marlo-Valle-CV.pdf" download>CV</a>.</p>
   </header>
   <ol class="exp">
-    <li><p class="cuando">2025 – actualidad</p><div><h3>Desarrollador full stack independiente</h3><p class="donde">Guayaquil</p></div><p>Tienda online y módulo de facturación electrónica propios; sitios y e-commerce para clientes.</p></li>
-    <li><p class="cuando">2024 – actualidad</p><div><h3>Desarrollador full stack / Automation Engineer</h3><p class="donde">Empresa de software e inteligencia artificial</p></div><p>Suite de chatbots con IA para empresas y emprendedores: atención, agendamiento por WhatsApp, conciliación bancaria y recepcionista por voz. Pagos con Datafast y Stripe, frontend en React y despliegue de los servicios.</p></li>
-    <li><p class="cuando">2025 – actualidad</p><div><h3>Desarrollador de software</h3><p class="donde">Clínica dental</p></div><p>Diseño, desarrollo y mantenimiento del ERP de la clínica, en producción.</p></li>
-    <li><p class="cuando">2025</p><div><h3>Ayudante de administración de sistemas</h3><p class="donde">ESPOL, Centro de Información Bibliotecario</p></div><p>Mantenimiento de los equipos y sistemas de cómputo de la biblioteca.</p></li>
+    <li><p class="cuando" data-en="2025 – present">2025 – actualidad</p><div><h3 data-en="Independent full stack developer">Desarrollador full stack independiente</h3><p class="donde">Guayaquil</p></div><p data-en="My own online store and electronic invoicing module; websites and online stores for clients.">Tienda online y módulo de facturación electrónica propios; sitios y e-commerce para clientes.</p></li>
+    <li><p class="cuando" data-en="2024 – present">2024 – actualidad</p><div><h3 data-en="Full stack developer / Automation Engineer">Desarrollador full stack / Automation Engineer</h3><p class="donde" data-en="Software and artificial intelligence company">Empresa de software e inteligencia artificial</p></div><p data-en="A suite of AI chatbots for companies and entrepreneurs: customer service, scheduling over WhatsApp, bank reconciliation and a voice receptionist. Payments with Datafast and Stripe, the React frontend and deployment of the services.">Suite de chatbots con IA para empresas y emprendedores: atención, agendamiento por WhatsApp, conciliación bancaria y recepcionista por voz. Pagos con Datafast y Stripe, frontend en React y despliegue de los servicios.</p></li>
+    <li><p class="cuando" data-en="2025 – present">2025 – actualidad</p><div><h3 data-en="Software developer">Desarrollador de software</h3><p class="donde" data-en="Dental clinic">Clínica dental</p></div><p data-en="Design, development and maintenance of the clinic's ERP, which is in production.">Diseño, desarrollo y mantenimiento del ERP de la clínica, en producción.</p></li>
+    <li><p class="cuando">2025</p><div><h3 data-en="Systems administration assistant">Ayudante de administración de sistemas</h3><p class="donde" data-en="ESPOL, Library Information Center">ESPOL, Centro de Información Bibliotecario</p></div><p data-en="Maintenance of the library's computers and systems.">Mantenimiento de los equipos y sistemas de cómputo de la biblioteca.</p></li>
   </ol>
 </div></section>
 
 <section class="band" id="tecnologias" style="padding-top:0"><div class="wrap">
   <header class="cab">
-    <h2>Tecnologías</h2>
-    <p>Toca una para ver cómo la uso y en qué proyectos.</p>
+    <h2 data-en="Technologies">Tecnologías</h2>
+    <p data-en="Tap one to see how I use it and in which projects.">Toca una para ver cómo la uso y en qué proyectos.</p>
   </header>
   <div class="explorador">
     <div class="grupos" id="grupos"></div>
@@ -499,98 +507,155 @@ button{font:inherit;color:inherit}
 
 <section class="band" id="proceso" style="padding-top:0"><div class="wrap">
   <header class="cab">
-    <h2>Cómo trabajo</h2>
-    <p>El mismo camino para una página sencilla o para un sistema completo.</p>
+    <h2 data-en="How I work">Cómo trabajo</h2>
+    <p data-en="The same process for a simple website or a complete system.">El mismo camino para una página sencilla o para un sistema completo.</p>
   </header>
   <ol class="pasos" id="pasos"></ol>
   <div class="paso-detalle" id="pasoDetalle" aria-live="polite"></div>
 </div></section>
 
 <section class="band" id="contacto" style="padding-top:0"><div class="wrap contacto">
-  <h2>¿Tienes un proyecto?</h2>
-  <p class="intro">Cuéntame qué necesitas y te respondo con una propuesta. Trabajo con avances semanales y entrego el código documentado.</p>
+  <h2 data-en="Got a project?">¿Tienes un proyecto?</h2>
+  <p class="intro" data-en="Tell me what you need and I'll get back to you with a proposal. I work with weekly progress updates and hand over documented code.">Cuéntame qué necesitas y te respondo con una propuesta. Trabajo con avances semanales y entrego el código documentado.</p>
   <ul class="lista">
     <li><a href="https://wa.me/593983405137"><span class="k">WhatsApp</span><span class="v">098 340 5137</span></a></li>
-    <li><a href="mailto:marsalvatore2801@gmail.com"><span class="k">Correo</span><span class="v">marsalvatore2801@gmail.com</span></a></li>
+    <li><a href="mailto:marsalvatore2801@gmail.com"><span class="k" data-en="Email">Correo</span><span class="v">marsalvatore2801@gmail.com</span></a></li>
     <li><a href="https://github.com/MarSalvatore28"><span class="k">GitHub</span><span class="v">@MarSalvatore28</span></a></li>
-    <li><a href="cv/Marlo-Valle-CV.pdf" download><span class="k">CV</span><span class="v">Descargar en PDF</span></a></li>
+    <li><a href="cv/Marlo-Valle-CV.pdf" download><span class="k">CV</span><span class="v" data-en="Download as PDF">Descargar en PDF</span></a></li>
   </ul>
 </div></section>
 </main>
-<footer class="wrap"><div class="pie meta"><span>Marlo Valle · Guayaquil, Ecuador</span><span>Esta página tiene el estilo de <a href="https://cinta-32z.pages.dev">Cinta</a>, una app que hice.</span></div></footer>
+<footer class="wrap"><div class="pie meta"><span>Marlo Valle · Guayaquil, Ecuador</span><span><span data-en="This page is styled after">Esta página tiene el estilo de</span> <a href="https://cinta-32z.pages.dev">Cinta</a><span data-en=", an app I made.">, una app que hice.</span></span></div></footer>
 
 <script>
 {
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = s => document.querySelector(s);
 
+  // ---- idioma ----
+  // El español está en el HTML; el inglés va al lado, en data-en (texto) y data-en-alt, data-en-aria-label... (atributos).
+  // Los textos que arma el script usan L(es, en) y se leen con tx().
+  let idioma = 'es';
+  try { idioma = localStorage.getItem('idioma') || ''; } catch {}
+  if (idioma !== 'es' && idioma !== 'en') idioma = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en';
+  const L = (es, en) => ({es, en});
+  const tx = v => typeof v === 'string' ? v : v[idioma];
+  const ATRIBUTOS = ['alt', 'aria-label', 'title', 'content'];
+  const alCambiar = [];
+  function traducirPagina() {
+    document.documentElement.lang = idioma;
+    document.querySelectorAll('[data-en]').forEach(el => {
+      if (!('es' in el.dataset)) el.dataset.es = el.textContent;
+      el.textContent = idioma === 'en' ? el.dataset.en : el.dataset.es;
+    });
+    ATRIBUTOS.forEach(a => document.querySelectorAll(`[data-en-${a}]`).forEach(el => {
+      const guardado = 'data-es-' + a;
+      if (!el.hasAttribute(guardado)) el.setAttribute(guardado, el.getAttribute(a) || '');
+      el.setAttribute(a, el.getAttribute(idioma === 'en' ? 'data-en-' + a : guardado));
+    }));
+    document.querySelectorAll('.idioma [data-idioma]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.idioma === idioma)));
+  }
+  traducirPagina();
+  $('.idioma').addEventListener('click', e => {
+    const b = e.target.closest('[data-idioma]');
+    if (!b || b.dataset.idioma === idioma) return;
+    idioma = b.dataset.idioma;
+    try { localStorage.setItem('idioma', idioma); } catch {}
+    traducirPagina();
+    alCambiar.forEach(f => f());
+  });
+
   // Portada: el rol se escribe una sola vez y el cabezal sigue al cursor
+  const ROL = L('Desarrollador full stack en Guayaquil.', 'Full stack developer in Guayaquil.');
   const rol = $('#rol'), falta = $('#rolFalta'), cursor = $('#cursorRol'), riel = $('#rielPortada');
   const seguir = () => {
     const a = riel.getBoundingClientRect(), c = cursor.getBoundingClientRect();
     riel.style.setProperty('--x', Math.round(c.left - a.left + c.width / 2) + 'px');
   };
-  if (rol && !quieto) {
-    const texto = rol.textContent;
-    let i = 0;
-    rol.textContent = ''; falta.textContent = texto; seguir();
+  let rolI = Infinity;
+  const pintarRol = () => { const t = tx(ROL); rol.textContent = t.slice(0, rolI); falta.textContent = t.slice(rolI); seguir(); };
+  if (!quieto) {
+    rolI = 0; pintarRol();
     const paso = () => {
-      i++;
-      rol.textContent = texto.slice(0, i); falta.textContent = texto.slice(i); seguir();
-      if (i < texto.length) setTimeout(paso, texto[i - 1] === ' ' ? 90 : 48);
+      rolI++; pintarRol();
+      const t = tx(ROL);
+      if (rolI < t.length) setTimeout(paso, t[rolI - 1] === ' ' ? 90 : 48);
     };
     setTimeout(paso, 700);
-  } else if (rol) seguir();
+  } else pintarRol();
   addEventListener('resize', seguir);
+  alCambiar.push(pintarRol);
 
-  const NOMBRES = {cinta: 'Cinta', conciliacion: 'Conciliación bancaria', ecval: 'ec-validaciones', agenda: 'Agenda', tienda: 'Tienda online',
-    factura: 'Facturación SRI', toner: 'TonerExpress', automata: 'Chatbots n8n', erpnext: 'ERPNext', clinica: 'ERP clínica', printflow: 'PrintFlow',
+  const NOMBRES = {cinta: 'Cinta', conciliacion: L('Conciliación bancaria', 'Conciliación'), ecval: 'ec-validaciones', agenda: 'Agenda', tienda: L('Tienda online', 'Online store'),
+    factura: L('Facturación SRI', 'SRI invoicing'), toner: 'TonerExpress', automata: L('Chatbots n8n', 'n8n chatbots'), erpnext: 'ERPNext', clinica: L('ERP clínica', 'Clinic ERP'), printflow: 'PrintFlow',
     teleconsulta: 'Teleconsulta', autoalojado: 'Autoalojado'};
 
   const TEC = [
-    ['Lenguajes y frontend', [
-      ['JavaScript', 'Mi lenguaje de todos los días, en el navegador y en el servidor. Cinta, ec-validaciones y Agenda están hechos con JavaScript puro, sin frameworks ni pasos de compilación.', ['cinta', 'conciliacion', 'ecval', 'agenda', 'tienda', 'toner', 'printflow']],
-      ['TypeScript', 'Para que el editor avise de los errores antes de ejecutar. ec-validaciones trae sus tipos, así quien la instala ve qué recibe y qué devuelve cada función.', ['ecval']],
-      ['React', 'Frontends de sistemas que la gente usa todo el día: la tienda TonerExpress, el ERP de la clínica y PrintFlow.', ['toner', 'clinica', 'printflow']],
-      ['HTML y CSS', 'Interfaces escritas a mano y pensadas primero para el celular. Los cambios de luz de Cinta, del amanecer a la noche, son solo CSS.', ['cinta', 'agenda']],
-      ['PWA', 'Apps web que se instalan como una app normal y funcionan sin conexión. Cinta guarda lo que escribes en el dispositivo y abre aunque no haya internet.', ['cinta']]
+    [L('Lenguajes y frontend', 'Languages and frontend'), [
+      ['JavaScript', L('Mi lenguaje de todos los días, en el navegador y en el servidor. Cinta, ec-validaciones y Agenda están hechos con JavaScript puro, sin frameworks ni pasos de compilación.',
+        'My everyday language, in the browser and on the server. Cinta, ec-validaciones and Agenda are written in plain JavaScript, with no frameworks and no build step.'), ['cinta', 'conciliacion', 'ecval', 'agenda', 'tienda', 'toner', 'printflow']],
+      ['TypeScript', L('Para que el editor avise de los errores antes de ejecutar. ec-validaciones trae sus tipos, así quien la instala ve qué recibe y qué devuelve cada función.',
+        'So the editor catches errors before anything runs. ec-validaciones ships with its types, so whoever installs it can see what each function takes and returns.'), ['ecval']],
+      ['React', L('Frontends de sistemas que la gente usa todo el día: la tienda TonerExpress, el ERP de la clínica y PrintFlow.',
+        'Frontends for systems people use all day: the TonerExpress store, the clinic\'s ERP and PrintFlow.'), ['toner', 'clinica', 'printflow']],
+      [L('HTML y CSS', 'HTML and CSS'), L('Interfaces escritas a mano y pensadas primero para el celular. Los cambios de luz de Cinta, del amanecer a la noche, son solo CSS.',
+        'Hand-written interfaces, designed for phones first. The lighting changes in Cinta, from sunrise to night, are just CSS.'), ['cinta', 'agenda']],
+      ['PWA', L('Apps web que se instalan como una app normal y funcionan sin conexión. Cinta guarda lo que escribes en el dispositivo y abre aunque no haya internet.',
+        'Web apps that install like a regular app and work offline. Cinta saves what you write on the device and opens even without internet.'), ['cinta']]
     ]],
-    ['Backend y datos', [
-      ['Node.js', 'APIs REST para tiendas y sistemas: pedidos, inventario, pagos, reportes y correos automáticos. En Teleconsulta, un servidor de WebSocket que conecta a médico y paciente.', ['tienda', 'toner', 'printflow', 'teleconsulta']],
-      ['C# y .NET', 'El módulo de facturación electrónica: arma el XML, lo firma con XAdES, lo envía al SRI y devuelve el PDF. Tiene 79 pruebas automáticas.', ['factura']],
-      ['Python', 'ERPNext está hecho en Python con Frappe; ahí construí el módulo SRI. También lo uso para scripts y para cargar datos.', ['erpnext']],
-      ['PostgreSQL', 'La base del ERP de la clínica y de PrintFlow. En los chatbots guarda conversaciones, horarios y citas.', ['clinica', 'printflow', 'automata', 'autoalojado']],
-      ['MySQL', 'Catálogo, usuarios, pedidos e inventario de TonerExpress.', ['toner']],
-      ['SQLite y D1', 'Para proyectos que tienen que ser simples de mantener. Agenda usa D1, el SQLite de Cloudflare, y la tienda usa SQLite.', ['agenda', 'tienda']]
+    [L('Backend y datos', 'Backend and data'), [
+      ['Node.js', L('APIs REST para tiendas y sistemas: pedidos, inventario, pagos, reportes y correos automáticos. En Teleconsulta, un servidor de WebSocket que conecta a médico y paciente.',
+        'REST APIs for stores and business systems: orders, inventory, payments, reports and automatic emails. In Teleconsulta, a WebSocket server that connects doctor and patient.'), ['tienda', 'toner', 'printflow', 'teleconsulta']],
+      [L('C# y .NET', 'C# and .NET'), L('El módulo de facturación electrónica: arma el XML, lo firma con XAdES, lo envía al SRI y devuelve el PDF. Tiene 79 pruebas automáticas.',
+        'The electronic invoicing module: it builds the XML, signs it with XAdES, sends it to the SRI and returns the PDF. It has 79 automated tests.'), ['factura']],
+      ['Python', L('ERPNext está hecho en Python con Frappe; ahí construí el módulo SRI. También lo uso para scripts y para cargar datos.',
+        'ERPNext is built in Python with Frappe, and that is where I built the SRI module. I also use it for scripts and data loading.'), ['erpnext']],
+      ['PostgreSQL', L('La base del ERP de la clínica y de PrintFlow. En los chatbots guarda conversaciones, horarios y citas.',
+        'The database behind the clinic\'s ERP and PrintFlow. In the chatbots it stores conversations, schedules and appointments.'), ['clinica', 'printflow', 'automata', 'autoalojado']],
+      ['MySQL', L('Catálogo, usuarios, pedidos e inventario de TonerExpress.',
+        'Catalog, users, orders and inventory for TonerExpress.'), ['toner']],
+      [L('SQLite y D1', 'SQLite and D1'), L('Para proyectos que tienen que ser simples de mantener. Agenda usa D1, el SQLite de Cloudflare, y la tienda usa SQLite.',
+        'For projects that need to stay simple to maintain. Agenda uses D1, Cloudflare\'s SQLite, and the online store uses SQLite.'), ['agenda', 'tienda']]
     ]],
-    ['Integraciones', [
-      ['SRI', 'Facturas, notas de crédito y notas de débito autorizadas, en un módulo propio, en ERPNext y en la tienda. Además, una librería abierta que valida cédula, RUC y clave de acceso.', ['factura', 'erpnext', 'tienda', 'ecval']],
-      ['WhatsApp', 'Chatbots que atienden y agendan por WhatsApp. En Agenda, el consultorio manda el recordatorio de la cita con un clic y el mensaje ya escrito.', ['automata', 'agenda']],
-      ['WebRTC', 'Video y audio directo entre navegadores. Teleconsulta lo usa para la llamada, el chat y la pantalla compartida; el servidor solo presenta a las dos partes.', ['teleconsulta']],
-      ['Pagos', 'Cobros con tarjeta por Datafast en TonerExpress; Datafast y Stripe en la suite de chatbots para empresas.', ['toner']]
+    [L('Integraciones', 'Integrations'), [
+      ['SRI', L('Facturas, notas de crédito y notas de débito autorizadas, en un módulo propio, en ERPNext y en la tienda. Además, una librería abierta que valida cédula, RUC y clave de acceso.',
+        'Authorized invoices, credit notes and debit notes, in my own module, in ERPNext and in the online store. Also an open source library that validates the cédula, the RUC and access keys.'), ['factura', 'erpnext', 'tienda', 'ecval']],
+      ['WhatsApp', L('Chatbots que atienden y agendan por WhatsApp. En Agenda, el consultorio manda el recordatorio de la cita con un clic y el mensaje ya escrito.',
+        'Chatbots that answer customers and book appointments over WhatsApp. In Agenda, the practice sends the appointment reminder in one click, with the message already written.'), ['automata', 'agenda']],
+      ['WebRTC', L('Video y audio directo entre navegadores. Teleconsulta lo usa para la llamada, el chat y la pantalla compartida; el servidor solo presenta a las dos partes.',
+        'Direct video and audio between browsers. Teleconsulta uses it for the call, the chat and screen sharing; the server only introduces the two sides.'), ['teleconsulta']],
+      [L('Pagos', 'Payments'), L('Cobros con tarjeta por Datafast en TonerExpress; Datafast y Stripe en la suite de chatbots para empresas.',
+        'Card payments through Datafast in TonerExpress; Datafast and Stripe in the chatbot suite for businesses.'), ['toner']]
     ]],
-    ['Automatización e IA', [
-      ['n8n', 'Flujos que hacen solos el trabajo repetitivo: chatbots de atención, agendamiento con horarios por profesional, scraping para cargar la información de un negocio y alta automática de empresas. Tengo plantillas abiertas en GitHub, con pruebas.', ['automata']],
-      ['IA con LLM', 'Agentes que responden con la información real de cada negocio, consultan horarios libres y dejan la cita agendada.', ['automata']]
+    [L('Automatización e IA', 'Automation and AI'), [
+      ['n8n', L('Flujos que hacen solos el trabajo repetitivo: chatbots de atención, agendamiento con horarios por profesional, scraping para cargar la información de un negocio y alta automática de empresas. Tengo plantillas abiertas en GitHub, con pruebas.',
+        'Workflows that handle repetitive work on their own: customer service chatbots, scheduling with hours per professional, scraping to load a business\'s information and automatic company sign-up. I have open templates on GitHub, with tests.'), ['automata']],
+      [L('IA con LLM', 'AI with LLMs'), L('Agentes que responden con la información real de cada negocio, consultan horarios libres y dejan la cita agendada.',
+        'Agents that answer with each business\'s real information, check open time slots and leave the appointment booked.'), ['automata']]
     ]],
-    ['Infraestructura', [
-      ['Git y GitHub Actions', 'Cada cambio corre las pruebas solo. ec-validaciones prueba en tres versiones de Node; PrintFlow además pasa por SonarCloud y se despliega en Azure.', ['ecval', 'agenda', 'teleconsulta', 'autoalojado', 'printflow']],
-      ['Cloudflare', 'Cinta, Agenda, Conciliación bancaria y la demo de ec-validaciones están en Cloudflare Pages. Agenda usa además Functions y D1, sin servidor que mantener.', ['cinta', 'agenda', 'conciliacion', 'ecval']],
-      ['Docker', 'Cada servicio con su entorno, igual en mi máquina que en producción. En Autoalojado, Postgres corre en Docker con respaldos diarios.', ['clinica', 'printflow', 'autoalojado']],
-      ['Linux y nginx', 'Servidores propios con HTTPS, firewall y despliegues sin cortes. Lo dejé en scripts con pruebas en Autoalojado.', ['autoalojado']],
-      ['AWS y Azure', 'ERPNext desplegado en AWS Lightsail para un cliente; PrintFlow en Azure con despliegue automático.', ['erpnext', 'printflow']]
+    [L('Infraestructura', 'Infrastructure'), [
+      [L('Git y GitHub Actions', 'Git and GitHub Actions'), L('Cada cambio corre las pruebas solo. ec-validaciones prueba en tres versiones de Node; PrintFlow además pasa por SonarCloud y se despliega en Azure.',
+        'Every change runs the tests automatically. ec-validaciones is tested on three Node versions; PrintFlow also goes through SonarCloud and deploys to Azure.'), ['ecval', 'agenda', 'teleconsulta', 'autoalojado', 'printflow']],
+      ['Cloudflare', L('Cinta, Agenda, Conciliación bancaria y la demo de ec-validaciones están en Cloudflare Pages. Agenda usa además Functions y D1, sin servidor que mantener.',
+        'Cinta, Agenda, Conciliación and the ec-validaciones demo run on Cloudflare Pages. Agenda also uses Functions and D1, with no server to maintain.'), ['cinta', 'agenda', 'conciliacion', 'ecval']],
+      ['Docker', L('Cada servicio con su entorno, igual en mi máquina que en producción. En Autoalojado, Postgres corre en Docker con respaldos diarios.',
+        'Each service gets its own environment, the same on my machine as in production. In Autoalojado, Postgres runs in Docker with daily backups.'), ['clinica', 'printflow', 'autoalojado']],
+      [L('Linux y nginx', 'Linux and nginx'), L('Servidores propios con HTTPS, firewall y despliegues sin cortes. Lo dejé en scripts con pruebas en Autoalojado.',
+        'Self-managed servers with HTTPS, a firewall and zero-downtime deploys. I turned all of that into tested scripts in Autoalojado.'), ['autoalojado']],
+      [L('AWS y Azure', 'AWS and Azure'), L('ERPNext desplegado en AWS Lightsail para un cliente; PrintFlow en Azure con despliegue automático.',
+        'ERPNext deployed on AWS Lightsail for a client; PrintFlow on Azure with automatic deployment.'), ['erpnext', 'printflow']]
     ]]
   ];
 
   // ---- explorador ----
   const grupos = $('#grupos');
   let escribiendo = 0;
-  grupos.innerHTML = TEC.map(([g, items], gi) => `<div class="grupo"><h3>${g}</h3><div class="tecs">${
-    items.map(([n], ti) => `<button type="button" class="tec" data-g="${gi}" data-t="${ti}" aria-pressed="false">${n}</button>`).join('')}</div></div>`).join('');
+  grupos.innerHTML = TEC.map(([g, items], gi) => `<div class="grupo"><h3>${tx(g)}</h3><div class="tecs">${
+    items.map(([n], ti) => `<button type="button" class="tec" data-g="${gi}" data-t="${ti}" aria-pressed="false">${tx(n)}</button>`).join('')}</div></div>`).join('');
 
   // En pantallas angostas la ficha va justo debajo del grupo tocado, para que el cambio se vea
   const maquina = $('.maquina-ficha'), explorador = $('.explorador'), angosto = matchMedia('(max-width: 960px)');
-  let grupoActual = 0;
+  let grupoActual = 0, tecActual = 0;
   function ubicarFicha(gi) {
     const grupo = grupos.querySelectorAll('.grupo')[gi];
     if (angosto.matches) { if (maquina.previousElementSibling !== grupo) grupo.after(maquina); }
@@ -600,17 +665,17 @@ button{font:inherit;color:inherit}
 
   const escapar = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   function mostrar(gi, ti, boton) {
-    const [g, items] = TEC[gi], [nombre, uso, proyectos] = items[ti];
+    const [g, items] = TEC[gi], [nombre, usoTx, proyectos] = items[ti], uso = tx(usoTx);
     grupos.querySelectorAll('.tec').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.g == gi && c.dataset.t == ti)));
     const antes = boton && boton.getBoundingClientRect().top;
-    grupoActual = Number(gi); ubicarFicha(grupoActual);
+    grupoActual = Number(gi); tecActual = Number(ti); ubicarFicha(grupoActual);
     if (boton) {
       scrollBy({top: boton.getBoundingClientRect().top - antes, behavior: 'instant'});
       if (angosto.matches) maquina.scrollIntoView({behavior: quieto ? 'auto' : 'smooth', block: 'nearest'});
     }
-    $('#fichaGrupo').textContent = g;
-    $('#fichaNombre').textContent = nombre;
-    $('#fichaProyectos').innerHTML = '<span>Dónde:</span>' + proyectos.map(p => `<a href="#p-${p}" data-ir="${p}">${NOMBRES[p]}</a>`).join('');
+    $('#fichaGrupo').textContent = tx(g);
+    $('#fichaNombre').textContent = tx(nombre);
+    $('#fichaProyectos').innerHTML = `<span>${tx(L('Dónde:', 'Where:'))}</span>` + proyectos.map(p => `<a href="#p-${p}" data-ir="${p}">${tx(NOMBRES[p])}</a>`).join('');
     // El texto completo queda para lectores de pantalla y reserva el alto; encima se escribe a máquina
     const el = $('#fichaUso'), id = ++escribiendo;
     el.innerHTML = `<span class="sr">${escapar(uso)}</span><span class="ficha-texto" aria-hidden="true"><span class="fantasma">${escapar(uso)}</span><span class="vivo"></span></span>`;
@@ -627,16 +692,28 @@ button{font:inherit;color:inherit}
   }
   grupos.addEventListener('click', e => { const c = e.target.closest('.tec'); if (c) mostrar(c.dataset.g, c.dataset.t, c); });
   mostrar(0, 0);
+  alCambiar.push(() => {
+    grupos.querySelectorAll('.grupo h3').forEach((h, gi) => { h.textContent = tx(TEC[gi][0]); });
+    grupos.querySelectorAll('.tec').forEach(c => { c.textContent = tx(TEC[c.dataset.g][1][c.dataset.t][0]); });
+    mostrar(grupoActual, tecActual);
+  });
 
   // ---- filtros de proyectos ----
+  // Se filtra por las tecnologías de cada tarjeta (data-tecs), que no cambian con el idioma
   const tarjetas = [...document.querySelectorAll('#listaProyectos .p')];
-  const filtros = [['Todos', null], ['JavaScript', 'JavaScript'], ['React', 'React'], ['Node.js', 'Node.js'], ['SRI', 'SRI'],
-    ['n8n e IA', /n8n|LLM/], ['Cloudflare', 'Cloudflare'], ['PostgreSQL', 'PostgreSQL'], ['Docker', 'Docker']];
-  const coincide = (t, f) => !f || [...t.querySelectorAll('.tags span')].some(s => f instanceof RegExp ? f.test(s.textContent) : s.textContent.includes(f));
+  tarjetas.forEach(t => { t.dataset.tecs = [...t.querySelectorAll('.tags span')].map(s => s.textContent).join('|'); });
+  const filtros = [[L('Todos', 'All'), null], ['JavaScript', 'JavaScript'], ['React', 'React'], ['Node.js', 'Node.js'], ['SRI', 'SRI'],
+    [L('n8n e IA', 'n8n and AI'), /n8n|LLM/], ['Cloudflare', 'Cloudflare'], ['PostgreSQL', 'PostgreSQL'], ['Docker', 'Docker']];
+  const coincide = (t, f) => !f || t.dataset.tecs.split('|').some(s => f instanceof RegExp ? f.test(s) : s.includes(f));
   const barra = $('#filtros');
-  barra.innerHTML = '<span class="meta">Filtrar por</span>' + filtros.map(([n, f], i) =>
-    `<button type="button" class="filtro" data-i="${i}" aria-pressed="${i === 0}">${n}<span class="n"> ${tarjetas.filter(t => coincide(t, f)).length}</span></button>`).join('');
+  let filtroActual = 0;
+  const pintarFiltros = () => {
+    barra.innerHTML = `<span class="meta">${tx(L('Filtrar por', 'Filter by'))}</span>` + filtros.map(([n, f], i) =>
+      `<button type="button" class="filtro" data-i="${i}" aria-pressed="${i === filtroActual}">${tx(n)}<span class="n"> ${tarjetas.filter(t => coincide(t, f)).length}</span></button>`).join('');
+  };
+  pintarFiltros();
   function filtrar(i) {
+    filtroActual = i;
     barra.querySelectorAll('.filtro').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.i == i)));
     const f = filtros[i][1];
     tarjetas.forEach(t => t.classList.toggle('oculto', !coincide(t, f)));
@@ -649,12 +726,19 @@ button{font:inherit;color:inherit}
     revisarLeer();
   }
   barra.addEventListener('click', e => { const c = e.target.closest('.filtro'); if (c) filtrar(Number(c.dataset.i)); });
+  alCambiar.push(() => {
+    // Al cambiar de idioma se vuelven a escribir las etiquetas; el foco se queda en el mismo botón
+    const enfocado = document.activeElement && document.activeElement.closest('.filtro');
+    pintarFiltros();
+    if (enfocado) barra.querySelector(`[data-i="${enfocado.dataset.i}"]`).focus();
+  });
 
   // En el celular las descripciones largas se pliegan a tres líneas
+  const LEER = L('Leer más', 'Read more'), LEER_MENOS = L('Leer menos', 'Read less');
   document.querySelectorAll('#listaProyectos .desc').forEach((d, i) => {
     d.id = d.id || 'desc-' + i;
     const b = document.createElement('button');
-    b.type = 'button'; b.className = 'leer'; b.textContent = 'Leer más'; b.hidden = true;
+    b.type = 'button'; b.className = 'leer'; b.textContent = tx(LEER); b.hidden = true;
     b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', d.id);
     d.after(b);
   });
@@ -673,12 +757,16 @@ button{font:inherit;color:inherit}
     const b = e.target.closest('.leer'); if (!b) return;
     const abierta = b.closest('.p').classList.toggle('abierta');
     b.setAttribute('aria-expanded', String(abierta));
-    b.textContent = abierta ? 'Leer menos' : 'Leer más';
+    b.textContent = tx(abierta ? LEER_MENOS : LEER);
     revisarLeer();
   });
   addEventListener('resize', revisarLeer);
   document.fonts.ready.then(revisarLeer);
   revisarLeer();
+  alCambiar.push(() => {
+    document.querySelectorAll('#listaProyectos .leer').forEach(b => { b.textContent = tx(b.closest('.p').classList.contains('abierta') ? LEER_MENOS : LEER); });
+    revisarLeer();
+  });
 
   // Desde la ficha: lleva al proyecto y lo marca un momento
   $('#fichaProyectos').addEventListener('click', e => {
@@ -693,21 +781,52 @@ button{font:inherit;color:inherit}
 
   // ---- cómo trabajo ----
   const PASOS = [
-    ['Escucho', 'Una conversación para entender el negocio: qué se hace hoy a mano, qué molesta y qué debería pasar solo. Salgo con una lista clara de lo que hace falta y de lo que no.', 'Agenda', 'Antes de programar definí lo que necesita un consultorio: servicios con su duración, horario de mañana y tarde, bloqueos y cancelar sin crear cuenta.'],
-    ['Propongo', 'Alcance, precio y fechas por escrito, por etapas. Si ayuda a decidir, un prototipo navegable antes de programar.', 'Tienda online', 'La base ya existe y cada tienda se configura desde el panel, así la propuesta se enfoca en lo que cambia para cada cliente.'],
-    ['Construyo', 'Avances cada semana en un enlace que se abre desde el celular. Todo en Git desde el primer día, para que nada se pierda y cada cambio tenga su historia.', 'Cinta', 'Cada ajuste de luz, sonido y papel se probó en el celular antes de seguir.'],
-    ['Pruebo', 'Pruebas automáticas en lo que no puede fallar: cálculos, facturas, horarios, pagos. Corren solas cada vez que cambio algo.', 'Facturación SRI', '79 pruebas automáticas; ec-validaciones y Agenda prueban en cada cambio con GitHub Actions.'],
-    ['Publico y acompaño', 'Despliegue, dominio, capacitación y soporte. Entrego el código documentado y sigo disponible para mejoras.', 'ERP para clínica', 'En producción y en uso diario; me encargo de su mantenimiento.']
+    [L('Escucho', 'Listen'),
+      L('Una conversación para entender el negocio: qué se hace hoy a mano, qué molesta y qué debería pasar solo. Salgo con una lista clara de lo que hace falta y de lo que no.',
+        'A conversation to understand the business: what is done by hand today, what gets in the way and what should happen on its own. I come out of it with a clear list of what is needed and what is not.'),
+      'Agenda',
+      L('Antes de programar definí lo que necesita un consultorio: servicios con su duración, horario de mañana y tarde, bloqueos y cancelar sin crear cuenta.',
+        'Before writing any code I defined what a practice needs: services with their duration, morning and afternoon hours, blocked times and cancelling without creating an account.')],
+    [L('Propongo', 'Propose'),
+      L('Alcance, precio y fechas por escrito, por etapas. Si ayuda a decidir, un prototipo navegable antes de programar.',
+        'Scope, price and dates in writing, split into stages. If it helps you decide, a clickable prototype before any code.'),
+      L('Tienda online', 'Online store'),
+      L('La base ya existe y cada tienda se configura desde el panel, así la propuesta se enfoca en lo que cambia para cada cliente.',
+        'The base already exists and each store is set up from the dashboard, so the proposal focuses on what changes for each client.')],
+    [L('Construyo', 'Build'),
+      L('Avances cada semana en un enlace que se abre desde el celular. Todo en Git desde el primer día, para que nada se pierda y cada cambio tenga su historia.',
+        'Progress every week at a link you can open on your phone. Everything in Git from day one, so nothing gets lost and every change has its history.'),
+      'Cinta',
+      L('Cada ajuste de luz, sonido y papel se probó en el celular antes de seguir.',
+        'Every adjustment to the light, sound and paper was tested on a phone before moving on.')],
+    [L('Pruebo', 'Test'),
+      L('Pruebas automáticas en lo que no puede fallar: cálculos, facturas, horarios, pagos. Corren solas cada vez que cambio algo.',
+        'Automated tests for what cannot fail: calculations, invoices, schedules, payments. They run on their own every time I change something.'),
+      L('Facturación SRI', 'SRI invoicing'),
+      L('79 pruebas automáticas; ec-validaciones y Agenda prueban en cada cambio con GitHub Actions.',
+        '79 automated tests; ec-validaciones and Agenda run their tests on every change with GitHub Actions.')],
+    [L('Publico y acompaño', 'Launch and support'),
+      L('Despliegue, dominio, capacitación y soporte. Entrego el código documentado y sigo disponible para mejoras.',
+        'Deployment, domain, training and support. I hand over documented code and stay available for improvements.'),
+      L('ERP para clínica', 'Clinic ERP'),
+      L('En producción y en uso diario; me encargo de su mantenimiento.',
+        'In production and in daily use; I take care of its maintenance.')]
   ];
   const lista = $('#pasos');
-  lista.innerHTML = PASOS.map(([t], i) => `<li><button type="button" data-i="${i}" aria-pressed="${i === 0}">${t}</button></li>`).join('');
+  let pasoActual = 0;
+  lista.innerHTML = PASOS.map(([t], i) => `<li><button type="button" data-i="${i}" aria-pressed="${i === 0}">${tx(t)}</button></li>`).join('');
   function paso(i) {
+    pasoActual = i;
     lista.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.i == i)));
-    const [titulo, texto, ej, ejTexto] = PASOS[i];
-    $('#pasoDetalle').innerHTML = `<div><h3>${titulo}</h3><p>${texto}</p></div><div class="ejemplo"><b>Ejemplo: ${ej}</b><p>${ejTexto}</p></div>`;
+    const [titulo, texto, ej, ejTexto] = PASOS[i].map(tx);
+    $('#pasoDetalle').innerHTML = `<div><h3>${titulo}</h3><p>${texto}</p></div><div class="ejemplo"><b>${tx(L('Ejemplo', 'Example'))}: ${ej}</b><p>${ejTexto}</p></div>`;
   }
   lista.addEventListener('click', e => { const b = e.target.closest('button'); if (b) paso(Number(b.dataset.i)); });
   paso(0);
+  alCambiar.push(() => {
+    lista.querySelectorAll('button').forEach(b => { b.textContent = tx(PASOS[b.dataset.i][0]); });
+    paso(pasoActual);
+  });
 }
 </script>
 </body>
