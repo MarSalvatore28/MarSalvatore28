@@ -34,7 +34,68 @@ Trabajo directo con negocios de Ecuador, así que conozco lo que piden aquí: fa
 
 ---
 
-## Proyectos
+## Proyectos propios
+
+Código abierto o con demo en vivo: puedes probarlos ahora mismo.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Agenda](https://github.com/MarSalvatore28/agenda)
+<a href="https://agenda-29o.pages.dev"><img src="img/agenda.jpg" alt="Agenda: calendario de reservas" width="100%"/></a>
+
+Reservas de citas en línea para consultorios. El paciente elige servicio, día y hora desde el celular; el consultorio ve su agenda, marca asistencia y manda recordatorios por WhatsApp. Sin reservas dobles aunque dos personas reserven a la vez.
+
+`JavaScript` `Cloudflare Pages` `D1` `GitHub Actions`
+
+[Probar](https://agenda-29o.pages.dev) · [Panel](https://agenda-29o.pages.dev/admin) (clave `demo2026`) · [Código](https://github.com/MarSalvatore28/agenda)
+
+</td>
+<td width="50%" valign="top">
+
+### [Cinta](https://github.com/MarSalvatore28/cinta)
+<a href="https://cinta-32z.pages.dev"><img src="img/cinta.jpg" alt="Cinta de noche" width="100%"/></a>
+
+Una máquina de escribir en el navegador: la línea queda impresa al pulsar Enter. Luz que cambia con la hora del día, sonido sintetizado, tintas a elección y sprints. Se instala en el celular y funciona sin conexión.
+
+`JavaScript` `PWA` `Service Worker` `Web Audio`
+
+[Probar](https://cinta-32z.pages.dev) · [Código](https://github.com/MarSalvatore28/cinta)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ec-validaciones](https://github.com/MarSalvatore28/ec-validaciones)
+<a href="https://ec-validaciones.pages.dev"><img src="img/ec-validaciones.jpg" alt="Demo de ec-validaciones" width="100%"/></a>
+
+Librería open source para validar cédula, RUC y clave de acceso del SRI, generar claves de acceso y calcular el IVA. Sin dependencias, con tipos de TypeScript y pruebas en tres versiones de Node.
+
+`JavaScript` `TypeScript` `node:test` `MIT`
+
+[Demo](https://ec-validaciones.pages.dev) · [Código](https://github.com/MarSalvatore28/ec-validaciones)
+
+</td>
+<td width="50%" valign="top">
+
+### [Flujos de n8n](https://github.com/MarSalvatore28/automataSalvatore-s/tree/main/n8n)
+<a href="https://github.com/MarSalvatore28/automataSalvatore-s/tree/main/n8n"><img src="img/automata.png" alt="Flujo de n8n" width="100%"/></a>
+
+Plantillas listas para importar: agendamiento por WhatsApp con un agente de IA que reserva en Agenda, recordatorios de citas, formulario de contacto, ficha de un negocio con IA y consulta de comprobantes en el SRI. Con revisión automática.
+
+`n8n` `IA` `WhatsApp` `SRI`
+
+[Ver plantillas](https://github.com/MarSalvatore28/automataSalvatore-s/tree/main/n8n)
+
+</td>
+</tr>
+</table>
+
+## Trabajo para clientes
+
+De estos muestro lo que hacen; el código es privado.
 
 <table>
 <tr>
@@ -43,11 +104,9 @@ Trabajo directo con negocios de Ecuador, así que conozco lo que piden aquí: fa
 ### Tienda online con factura electrónica
 <img src="img/tienda-online.jpg" alt="Tienda online" width="100%"/>
 
-Plantilla de tienda para pymes de Ecuador: catálogo con variantes, carrito con cupones, proforma en PDF, pagos, inventario, reportes y **factura electrónica autorizada por el SRI**. Con el RUC del cliente, sus datos se llenan solos. Cada tienda nueva se configura desde el panel, sin tocar código.
+Plantilla de tienda para pymes: catálogo con variantes, carrito con cupones, pagos, inventario, reportes y **factura electrónica autorizada por el SRI**. Cada tienda nueva se configura desde el panel.
 
 `Node.js` `Express` `SQLite` `SRI`
-
-*Código privado · demo en vivo bajo pedido*
 
 </td>
 <td width="50%" valign="top">
@@ -55,63 +114,33 @@ Plantilla de tienda para pymes de Ecuador: catálogo con variantes, carrito con 
 ### Módulo de facturación electrónica SRI
 <img src="img/factura-sri.jpg" alt="Factura electrónica" width="100%"/>
 
-API que recibe el cliente y los productos y devuelve la factura firmada, enviada al SRI, con su PDF y XML. Se conecta con WordPress/WooCommerce, PHP, Node, Python o .NET. Incluye notas de crédito, envío por correo y consulta de RUC. 79 pruebas automáticas.
+API que recibe el cliente y los productos y devuelve la factura firmada y autorizada, con su PDF y XML. Se conecta con WooCommerce, PHP, Node, Python o .NET. 79 pruebas automáticas.
 
 `C#` `.NET` `XAdES` `SRI`
-
-*Código privado · demo en vivo bajo pedido*
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### NexoLegal
-<img src="img/nexolegal.png" alt="NexoLegal" width="100%"/>
-
-Sitio profesional para servicios legales: servicios, casos destacados y contacto. Diseño elegante y adaptado al celular.
-
-`React` `Node.js` `Tailwind CSS`
-
-*Proyecto para cliente*
-
-</td>
 <td width="50%" valign="top">
 
 ### TonerExpress
 <a href="https://tonerexpress-ec.com"><img src="img/tonerexpress.png" alt="TonerExpress" width="100%"/></a>
 
-E-commerce completo de suministros de impresión, con frontend y backend propios.
+E-commerce de suministros de impresión: cuentas verificadas, roles, catálogo por marca y modelo, pagos con Datafast, pedidos e inventario.
 
-`React` `TypeScript` `Node.js`
+`React` `Node.js` `MySQL` `Datafast`
 
-[Ver sitio](https://tonerexpress-ec.com) · [Backend](https://github.com/MarSalvatore28/BackToner)
+[Ver la tienda](https://tonerexpress-ec.com) · [Backend](https://github.com/MarSalvatore28/backToner)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### ERP: clínica odontológica y ERPNext con SRI
+### ERP para clínica odontológica y ERPNext con SRI
 <img src="img/erp.png" alt="ERP" width="100%"/>
 
-ERP en producción con 6 módulos: pacientes, citas, tratamientos, facturación, abonos e inventario, sobre una sola base de datos. También hice ERPNext con facturación SRI.
+ERP en producción con 6 módulos: pacientes, citas, tratamientos, facturación, abonos e inventario. También un módulo de facturación SRI para ERPNext desplegado en AWS.
 
 `React` `PostgreSQL` `Docker` `ERPNext`
-
-*Código privado*
-
-</td>
-<td width="50%" valign="top">
-
-### Chatbots y automatización
-<img src="img/automata.png" alt="Automatización" width="100%"/>
-
-Chatbots de atención y agendamiento de citas por WhatsApp, con horarios por profesional y excepciones. Flujos con n8n, scraping para cargar la información del negocio y pagos con Datafast y Stripe.
-
-`n8n` `WhatsApp Business API` `PostgreSQL` `LLM`
-
-*Proyectos para clientes · código privado*
 
 </td>
 </tr>
@@ -119,25 +148,12 @@ Chatbots de atención y agendamiento de citas por WhatsApp, con horarios por pro
 
 **Otros trabajos**
 
-- **Plataforma de telemedicina:** videollamadas entre médico y paciente con WebRTC, hecha a medida.
-- **PrintFlow:** sistema que registra los contadores de impresoras que llegan por correo, valida las lecturas y calcula la facturación mensual. Lo hicimos en equipo en la ESPOL, con CI/CD y despliegue en Azure. [Backend](https://github.com/MarSalvatore28/SE2-4-Printflow) · [Frontend](https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend)
-- **Dashboard del clima:** pronóstico con datos de Open-Meteo, gráficos y tabla por hora, en React y TypeScript. [Demo](https://marsalvatore28.github.io/DashboardSalvatore) · [Repositorio](https://github.com/MarSalvatore28/DashboardSalvatore)
-- **Landing para consultorio dental:** [Demo](https://landingsalvatore.vercel.app) · [Repositorio](https://github.com/MarSalvatore28/landingsalvatore)
-
-## Repositorios destacados
-
-| Repositorio | Qué es |
-|---|---|
-| [cinta](https://github.com/MarSalvatore28/cinta) | App de escritura tipo máquina de escribir: instalable, sin conexión, con ambientes según la hora · [probar](https://cinta-32z.pages.dev) |
-| [ec-validaciones](https://github.com/MarSalvatore28/ec-validaciones) | Librería open source: cédula, RUC y clave de acceso del SRI, IVA · [demo](https://ec-validaciones.pages.dev) |
-| [automata](https://github.com/MarSalvatore28/automataSalvatore-s/tree/main/n8n) | Plantillas de n8n: agendamiento por WhatsApp con IA, recordatorios, formularios y consulta de comprobantes del SRI |
-| [agenda](https://github.com/MarSalvatore28/agenda) | Reservas de citas en línea para consultorios con panel de administración, en Cloudflare Pages y D1 · [demo](https://agenda-29o.pages.dev) |
-| [SE2-4-Printflow](https://github.com/MarSalvatore28/SE2-4-Printflow) | API en Node, Express y PostgreSQL: ingesta de correos, validaciones, facturación, CI/CD y despliegue en Azure |
-| [SE2-4-Printflow-Frontend](https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend) | Web en React y TypeScript con avisos en tiempo real y exportación a PDF y Excel |
-| [backToner](https://github.com/MarSalvatore28/backToner) | Backend del e-commerce TonerExpress: catálogo, carrito, pagos con Datafast, pedidos e inventario |
-| [DashboardSalvatore](https://github.com/MarSalvatore28/DashboardSalvatore) | Dashboard del clima en React, TypeScript y Material UI |
-| [landingsalvatore](https://github.com/MarSalvatore28/landingsalvatore) | Landing page para un consultorio dental |
-| [gym-membership-quote](https://github.com/MarSalvatore28/gym-membership-quote) | Python con pruebas en pytest e integración continua con GitHub Actions |
+- **Chatbots con IA para empresas:** atención y agendamiento por WhatsApp con horarios por profesional, scraping para cargar la información del negocio y pagos con Datafast y Stripe.
+- **NexoLegal:** sitio para servicios legales, en React y Tailwind CSS.
+- **Plataforma de telemedicina:** videollamadas entre médico y paciente con WebRTC.
+- **PrintFlow** (equipo, ESPOL): contadores de impresoras por correo, validación de lecturas y facturación mensual, con CI/CD y despliegue en Azure. Fui Scrum Master. [Backend](https://github.com/MarSalvatore28/SE2-4-Printflow) · [Frontend](https://github.com/MarSalvatore28/SE2-4-Printflow-Frontend)
+- **Dashboard del clima** en React y TypeScript: [demo](https://marsalvatore28.github.io/DashboardSalvatore) · [código](https://github.com/MarSalvatore28/DashboardSalvatore)
+- **Landing para consultorio dental:** [demo](https://landingsalvatore.vercel.app) · [código](https://github.com/MarSalvatore28/landingsalvatore)
 
 ---
 
@@ -153,9 +169,9 @@ Chatbots de atención y agendamiento de citas por WhatsApp, con horarios por pro
 
 **Integraciones:** SRI (factura electrónica), WhatsApp Business API, Twilio, Datafast, Stripe, ERPNext
 
-**Infraestructura:** Docker, GitHub Actions, AWS, Azure, PM2
+**Infraestructura:** Docker, GitHub Actions, Cloudflare (Pages, D1), AWS, Azure, PM2
 
-**Automatización:** n8n, web scraping
+**Automatización e IA:** n8n, agentes con LLM, web scraping
 
 ---
 
