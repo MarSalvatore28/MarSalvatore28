@@ -119,6 +119,14 @@ Videoconsulta médica en el navegador, sin instalar nada. El médico manda un en
 </tr>
 </table>
 
+### Productos con código privado
+
+Tienen demo pública; el código lo muestro en una llamada.
+
+- **[Criba](https://criba-9jr.pages.dev)**: filtra hojas de vida para una vacante y muestra la línea del CV que prueba cada requisito. Los archivos no salen de la computadora. `JavaScript` `Web Workers` `pdf.js` `IndexedDB`
+- **[Contesta](https://contesta.68-211-145-136.sslip.io)**: recepcionista por voz que atiende llamadas por teléfono o desde el navegador, agenda citas, toma recados y transfiere a una persona. `Node.js` `SQLite` `Twilio` `Web Speech API`
+- **[Mostrador](https://mostrador.68-211-145-136.sslip.io)**: bot de WhatsApp que toma pedidos con IVA y envío, con bandeja en vivo para el equipo y tablero de pedidos. `Node.js` `SQLite` `WebSocket` `WhatsApp Cloud API`
+
 **[Autoalojado](https://github.com/MarSalvatore28/autoalojado)**: scripts en bash para publicar apps Node en un VPS propio, sin pagar plataforma. Preparan el servidor, crean el sitio en nginx con HTTPS, despliegan por releases con prueba de salud y vuelven al anterior si algo falla. Postgres en Docker con respaldos diarios. `Bash` `nginx` `pm2` `PostgreSQL` `Docker`
 
 ## Trabajo para clientes

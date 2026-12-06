@@ -121,6 +121,7 @@ button{font:inherit;color:inherit}
 .pieza .desc{margin-bottom:20px}
 .tags span+span::before{content:" / ";opacity:.6}
 .ligas{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:6px}
+.ligas .privado{font:var(--s) var(--mono);display:inline-flex;align-items:center;min-height:44px;opacity:.7}
 .priv{font:400 var(--s)/1.4 var(--mono);color:var(--ink2);display:inline-flex;align-items:center;min-height:44px}
 .principal{grid-template-columns:minmax(0,1fr)}
 .principal .foto{aspect-ratio:16/9}
@@ -387,6 +388,36 @@ button{font:inherit;color:inherit}
           <p class="ligas"><a href="https://68-211-145-136.sslip.io" data-en="Try the demo">Probar la demo</a><a href="https://github.com/MarSalvatore28/teleconsulta" data-en="Code">Código</a></p>
         </div>
       </article>
+      <article class="p pieza" id="p-criba">
+        <figure class="foto"><img src="img/criba.jpg" alt="Criba ordenando hojas de vida para una vacante de contador, con una casilla por requisito" data-en-alt="Criba ranking CVs for an accountant opening, with one box per requirement" width="1200" height="750" loading="lazy"></figure>
+        <div class="txt">
+          <p class="tipo" data-en="Own product · Private code">Producto propio · Código privado</p>
+          <h3>Criba</h3>
+          <p class="desc" data-en="Screens CVs for a job opening: reads PDF and Word files, extracts contact details, experience, education, languages and skills, and ranks candidates showing the CV line that backs each requirement. It flags duplicates, compares two candidates side by side and exports the shortlist. The files never leave the computer.">Filtra hojas de vida para una vacante: lee PDF y Word, saca contacto, experiencia, estudios, idiomas y habilidades, y ordena a los candidatos mostrando la línea del CV que prueba cada requisito. Detecta repetidos, compara dos candidatos y exporta la lista. Los archivos no salen de la computadora.</p>
+          <p class="tags"><span>JavaScript</span><span>Web Workers</span><span>pdf.js</span><span>IndexedDB</span><span>Cloudflare Pages</span></p>
+          <p class="ligas"><a href="https://criba-9jr.pages.dev" data-en="Try the demo">Probar la demo</a><span class="privado" data-en="Code available on request">Código a pedido</span></p>
+        </div>
+      </article>
+      <article class="p pieza" id="p-contesta">
+        <figure class="foto"><img src="img/contesta.jpg" alt="Panel de Contesta con la bandeja de llamadas y la transcripción de una llamada" data-en-alt="Contesta dashboard with the calls inbox and a call transcript" width="1200" height="750" loading="lazy"></figure>
+        <div class="txt">
+          <p class="tipo" data-en="Own product · Private code">Producto propio · Código privado</p>
+          <h3>Contesta</h3>
+          <p class="desc" data-en="Voice receptionist for clinics and small businesses: it answers phone calls or calls from the browser, gives prices and opening hours, books, reschedules and cancels appointments, takes messages and transfers to a person. The owner sees every call with its transcript in a dashboard.">Recepcionista por voz para consultorios y negocios: contesta llamadas por teléfono o desde el navegador, responde precios y horarios, agenda, cambia y cancela citas, toma recados y transfiere a una persona. El dueño ve cada llamada con su transcripción en un panel.</p>
+          <p class="tags"><span>Node.js</span><span>Express</span><span>SQLite</span><span>Twilio</span><span>Web Speech API</span></p>
+          <p class="ligas"><a href="https://contesta.68-211-145-136.sslip.io" data-en="Try the demo">Probar la demo</a><span class="privado" data-en="Code available on request">Código a pedido</span></p>
+        </div>
+      </article>
+      <article class="p pieza" id="p-mostrador">
+        <figure class="foto"><img src="img/mostrador.jpg" alt="Bandeja de Mostrador con las conversaciones de WhatsApp, los turnos y el pedido del cliente" data-en-alt="Mostrador inbox with WhatsApp conversations, queue numbers and the customer order" width="1200" height="750" loading="lazy"></figure>
+        <div class="txt">
+          <p class="tipo" data-en="Own product · Private code">Producto propio · Código privado</p>
+          <h3>Mostrador</h3>
+          <p class="desc" data-en="WhatsApp bot for restaurants and shops: it shows the menu, takes the order with VAT and delivery, and hands over to a person when the customer asks. The team answers from a live inbox and moves orders on a board that notifies the customer at every step.">Bot de WhatsApp para restaurantes y tiendas: muestra la carta, toma el pedido con IVA y envío y pasa a una persona cuando el cliente lo pide. El equipo atiende desde una bandeja en vivo y mueve los pedidos en un tablero que avisa al cliente en cada cambio.</p>
+          <p class="tags"><span>Node.js</span><span>Express</span><span>SQLite</span><span>WebSocket</span><span>WhatsApp Cloud API</span></p>
+          <p class="ligas"><a href="https://mostrador.68-211-145-136.sslip.io" data-en="Try the demo">Probar la demo</a><span class="privado" data-en="Code available on request">Código a pedido</span></p>
+        </div>
+      </article>
     </div>
 
     <div class="mas" data-grupo>
@@ -592,12 +623,12 @@ button{font:inherit;color:inherit}
 
   const NOMBRES = {cinta: 'Cinta', conciliacion: L('Conciliación bancaria', 'Conciliación'), ecval: 'ec-validaciones', agenda: 'Agenda', tienda: L('Tienda online', 'Online store'),
     factura: L('Facturación SRI', 'SRI invoicing'), toner: 'TonerExpress', automata: L('Chatbots n8n', 'n8n chatbots'), erpnext: 'ERPNext', clinica: L('ERP clínica', 'Clinic ERP'), printflow: 'PrintFlow',
-    teleconsulta: 'Teleconsulta', autoalojado: 'Autoalojado'};
+    teleconsulta: 'Teleconsulta', autoalojado: 'Autoalojado', criba: 'Criba', contesta: 'Contesta', mostrador: 'Mostrador'};
 
   const TEC = [
     [L('Lenguajes y frontend', 'Languages and frontend'), [
       ['JavaScript', L('Mi lenguaje de todos los días, en el navegador y en el servidor. Cinta, ec-validaciones y Agenda están hechos con JavaScript puro, sin frameworks ni pasos de compilación.',
-        'My everyday language, in the browser and on the server. Cinta, ec-validaciones and Agenda are written in plain JavaScript, with no frameworks and no build step.'), ['cinta', 'conciliacion', 'ecval', 'agenda', 'tienda', 'toner', 'printflow']],
+        'My everyday language, in the browser and on the server. Cinta, ec-validaciones and Agenda are written in plain JavaScript, with no frameworks and no build step.'), ['cinta', 'conciliacion', 'ecval', 'agenda', 'tienda', 'toner', 'printflow', 'criba']],
       ['TypeScript', L('Para que el editor avise de los errores antes de ejecutar. ec-validaciones trae sus tipos, así quien la instala ve qué recibe y qué devuelve cada función.',
         'So the editor catches errors before anything runs. ec-validaciones ships with its types, so whoever installs it can see what each function takes and returns.'), ['ecval']],
       ['React', L('Frontends de sistemas que la gente usa todo el día: la tienda TonerExpress, el ERP de la clínica y PrintFlow.',
@@ -609,7 +640,7 @@ button{font:inherit;color:inherit}
     ]],
     [L('Backend y datos', 'Backend and data'), [
       ['Node.js', L('APIs REST para tiendas y sistemas: pedidos, inventario, pagos, reportes y correos automáticos. En Teleconsulta, un servidor de WebSocket que conecta a médico y paciente.',
-        'REST APIs for stores and business systems: orders, inventory, payments, reports and automatic emails. In Teleconsulta, a WebSocket server that connects doctor and patient.'), ['tienda', 'toner', 'printflow', 'teleconsulta']],
+        'REST APIs for stores and business systems: orders, inventory, payments, reports and automatic emails. In Teleconsulta, a WebSocket server that connects doctor and patient.'), ['tienda', 'toner', 'printflow', 'teleconsulta', 'contesta', 'mostrador']],
       [L('C# y .NET', 'C# and .NET'), L('El módulo de facturación electrónica: arma el XML, lo firma con XAdES, lo envía al SRI y devuelve el PDF. Tiene 79 pruebas automáticas.',
         'The electronic invoicing module: it builds the XML, signs it with XAdES, sends it to the SRI and returns the PDF. It has 79 automated tests.'), ['factura']],
       ['Python', L('ERPNext está hecho en Python con Frappe; ahí construí el módulo SRI. También lo uso para scripts y para cargar datos.',
@@ -619,13 +650,13 @@ button{font:inherit;color:inherit}
       ['MySQL', L('Catálogo, usuarios, pedidos e inventario de TonerExpress.',
         'Catalog, users, orders and inventory for TonerExpress.'), ['toner']],
       [L('SQLite y D1', 'SQLite and D1'), L('Para proyectos que tienen que ser simples de mantener. Agenda usa D1, el SQLite de Cloudflare, y la tienda usa SQLite.',
-        'For projects that need to stay simple to maintain. Agenda uses D1, Cloudflare\'s SQLite, and the online store uses SQLite.'), ['agenda', 'tienda']]
+        'For projects that need to stay simple to maintain. Agenda uses D1, Cloudflare\'s SQLite, and the online store uses SQLite.'), ['agenda', 'tienda', 'contesta', 'mostrador']]
     ]],
     [L('Integraciones', 'Integrations'), [
       ['SRI', L('Facturas, notas de crédito y notas de débito autorizadas, en un módulo propio, en ERPNext y en la tienda. Además, una librería abierta que valida cédula, RUC y clave de acceso.',
         'Authorized invoices, credit notes and debit notes, in my own module, in ERPNext and in the online store. Also an open source library that validates the cédula, the RUC and access keys.'), ['factura', 'erpnext', 'tienda', 'ecval']],
       ['WhatsApp', L('Chatbots que atienden y agendan por WhatsApp. En Agenda, el consultorio manda el recordatorio de la cita con un clic y el mensaje ya escrito.',
-        'Chatbots that answer customers and book appointments over WhatsApp. In Agenda, the practice sends the appointment reminder in one click, with the message already written.'), ['automata', 'agenda']],
+        'Chatbots that answer customers and book appointments over WhatsApp. In Agenda, the practice sends the appointment reminder in one click, with the message already written.'), ['automata', 'agenda', 'mostrador']],
       ['WebRTC', L('Video y audio directo entre navegadores. Teleconsulta lo usa para la llamada, el chat y la pantalla compartida; el servidor solo presenta a las dos partes.',
         'Direct video and audio between browsers. Teleconsulta uses it for the call, the chat and screen sharing; the server only introduces the two sides.'), ['teleconsulta']],
       [L('Pagos', 'Payments'), L('Cobros con tarjeta por Datafast en TonerExpress; Datafast y Stripe en la suite de chatbots para empresas.',
@@ -635,17 +666,17 @@ button{font:inherit;color:inherit}
       ['n8n', L('Flujos que hacen solos el trabajo repetitivo: chatbots de atención, agendamiento con horarios por profesional, scraping para cargar la información de un negocio y alta automática de empresas. Tengo plantillas abiertas en GitHub, con pruebas.',
         'Workflows that handle repetitive work on their own: customer service chatbots, scheduling with hours per professional, scraping to load a business\'s information and automatic company sign-up. I have open templates on GitHub, with tests.'), ['automata']],
       [L('IA con LLM', 'AI with LLMs'), L('Agentes que responden con la información real de cada negocio, consultan horarios libres y dejan la cita agendada.',
-        'Agents that answer with each business\'s real information, check open time slots and leave the appointment booked.'), ['automata']]
+        'Agents that answer with each business\'s real information, check open time slots and leave the appointment booked.'), ['automata', 'criba', 'contesta', 'mostrador']]
     ]],
     [L('Infraestructura', 'Infrastructure'), [
       [L('Git y GitHub Actions', 'Git and GitHub Actions'), L('Cada cambio corre las pruebas solo. ec-validaciones prueba en tres versiones de Node; PrintFlow además pasa por SonarCloud y se despliega en Azure.',
-        'Every change runs the tests automatically. ec-validaciones is tested on three Node versions; PrintFlow also goes through SonarCloud and deploys to Azure.'), ['ecval', 'agenda', 'teleconsulta', 'autoalojado', 'printflow']],
+        'Every change runs the tests automatically. ec-validaciones is tested on three Node versions; PrintFlow also goes through SonarCloud and deploys to Azure.'), ['ecval', 'agenda', 'teleconsulta', 'autoalojado', 'printflow', 'criba', 'contesta', 'mostrador']],
       ['Cloudflare', L('Cinta, Agenda, Conciliación bancaria y la demo de ec-validaciones están en Cloudflare Pages. Agenda usa además Functions y D1, sin servidor que mantener.',
-        'Cinta, Agenda, Conciliación and the ec-validaciones demo run on Cloudflare Pages. Agenda also uses Functions and D1, with no server to maintain.'), ['cinta', 'agenda', 'conciliacion', 'ecval']],
+        'Cinta, Agenda, Conciliación and the ec-validaciones demo run on Cloudflare Pages. Agenda also uses Functions and D1, with no server to maintain.'), ['cinta', 'agenda', 'conciliacion', 'ecval', 'criba']],
       ['Docker', L('Cada servicio con su entorno, igual en mi máquina que en producción. En Autoalojado, Postgres corre en Docker con respaldos diarios.',
         'Each service gets its own environment, the same on my machine as in production. In Autoalojado, Postgres runs in Docker with daily backups.'), ['clinica', 'printflow', 'autoalojado']],
       [L('Linux y nginx', 'Linux and nginx'), L('Servidores propios con HTTPS, firewall y despliegues sin cortes. Lo dejé en scripts con pruebas en Autoalojado.',
-        'Self-managed servers with HTTPS, a firewall and zero-downtime deploys. I turned all of that into tested scripts in Autoalojado.'), ['autoalojado']],
+        'Self-managed servers with HTTPS, a firewall and zero-downtime deploys. I turned all of that into tested scripts in Autoalojado.'), ['autoalojado', 'contesta', 'mostrador']],
       [L('AWS y Azure', 'AWS and Azure'), L('ERPNext desplegado en AWS Lightsail para un cliente; PrintFlow en Azure con despliegue automático.',
         'ERPNext deployed on AWS Lightsail for a client; PrintFlow on Azure with automatic deployment.'), ['erpnext', 'printflow']]
     ]]
