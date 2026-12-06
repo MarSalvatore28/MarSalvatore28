@@ -106,17 +106,20 @@ Cruza el extracto del banco con el mayor contable: empareja por referencia, por 
 </td>
 <td width="50%" valign="top">
 
-### [Autoalojado](https://github.com/MarSalvatore28/autoalojado)
+### [Teleconsulta](https://github.com/MarSalvatore28/teleconsulta)
+<a href="https://github.com/MarSalvatore28/teleconsulta"><img src="img/teleconsulta.jpg" alt="Videollamada con el panel de notas de la consulta" width="100%"/></a>
 
-Scripts en bash para publicar apps Node en un VPS propio, sin pagar plataforma: prepara el servidor (SSH, firewall, fail2ban), crea el sitio en nginx con HTTPS de Let's Encrypt, despliega por releases con prueba de salud y vuelve al anterior si algo falla. Postgres en Docker con respaldos diarios.
+Videoconsulta médica en el navegador, sin instalar nada. El médico manda un enlace; el paciente prueba cámara y micrófono y espera en una sala hasta que lo admiten. Llamada con chat, pantalla compartida y notas de la consulta.
 
-`Bash` `nginx` `pm2` `PostgreSQL` `Docker` `bats`
+`WebRTC` `Node.js` `Express` `WebSocket`
 
-[Código y guía](https://github.com/MarSalvatore28/autoalojado)
+[Código](https://github.com/MarSalvatore28/teleconsulta)
 
 </td>
 </tr>
 </table>
+
+**[Autoalojado](https://github.com/MarSalvatore28/autoalojado)**: scripts en bash para publicar apps Node en un VPS propio, sin pagar plataforma. Preparan el servidor, crean el sitio en nginx con HTTPS, despliegan por releases con prueba de salud y vuelven al anterior si algo falla. Postgres en Docker con respaldos diarios. `Bash` `nginx` `pm2` `PostgreSQL` `Docker`
 
 ## Trabajo para clientes
 

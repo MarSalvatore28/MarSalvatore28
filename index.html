@@ -303,6 +303,16 @@ button{font:inherit;color:inherit}
           <p class="ligas"><a href="https://ec-validaciones.pages.dev">Ver la demo</a><a href="https://github.com/MarSalvatore28/ec-validaciones">Código</a></p>
         </div>
       </article>
+      <article class="p pieza" id="p-teleconsulta">
+        <figure class="foto"><img src="img/teleconsulta.jpg" alt="Videollamada de teleconsulta con el panel de notas de la consulta abierto" width="960" height="600" loading="lazy"></figure>
+        <div class="txt">
+          <p class="tipo">Producto propio · Tiempo real</p>
+          <h3>Teleconsulta</h3>
+          <p class="desc">Videoconsulta médica en el navegador, sin instalar nada: el médico crea la consulta y manda el enlace, el paciente prueba cámara y micrófono y espera en una sala hasta que lo admiten. Llamada con chat, pantalla compartida y notas de la consulta en forma de ficha.</p>
+          <p class="tags"><span>WebRTC</span><span>Node.js</span><span>Express</span><span>WebSocket</span><span>node:test</span></p>
+          <p class="ligas"><a href="https://github.com/MarSalvatore28/teleconsulta">Código</a></p>
+        </div>
+      </article>
     </div>
 
     <div class="mas" data-grupo>
@@ -360,6 +370,11 @@ button{font:inherit;color:inherit}
         </article>
       </div>
       <div class="filas" data-grupo>
+        <article class="p fila" id="p-autoalojado">
+          <div><p class="tipo">Código abierto · Infraestructura</p><h4>Autoalojado</h4></div>
+          <p class="desc">Scripts para publicar apps Node en un VPS propio: prepara el servidor, crea el sitio en nginx con HTTPS, despliega por releases con prueba de salud y vuelve al anterior si algo falla. Postgres en Docker con respaldos diarios y 104 pruebas.</p>
+          <div><p class="tags"><span>Bash</span><span>nginx</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span></p><p class="ligas"><a href="https://github.com/MarSalvatore28/autoalojado">Código y guía</a></p></div>
+        </article>
         <article class="p fila" id="p-clinica">
           <div><p class="tipo">Proyecto para cliente · En producción</p><h4>ERP para clínica odontológica</h4></div>
           <p class="desc">Sistema a medida, en uso diario, con 6 módulos: pacientes, citas, tratamientos, facturación, abonos e inventario, sobre una sola base de datos. Me encargo también de su mantenimiento.</p>
@@ -467,7 +482,8 @@ button{font:inherit;color:inherit}
   addEventListener('resize', seguir);
 
   const NOMBRES = {cinta: 'Cinta', conciliacion: 'Conciliación bancaria', ecval: 'ec-validaciones', agenda: 'Agenda', tienda: 'Tienda online',
-    factura: 'Facturación SRI', toner: 'TonerExpress', automata: 'Chatbots n8n', erpnext: 'ERPNext', clinica: 'ERP clínica', printflow: 'PrintFlow'};
+    factura: 'Facturación SRI', toner: 'TonerExpress', automata: 'Chatbots n8n', erpnext: 'ERPNext', clinica: 'ERP clínica', printflow: 'PrintFlow',
+    teleconsulta: 'Teleconsulta', autoalojado: 'Autoalojado'};
 
   const TEC = [
     ['Lenguajes y frontend', [
@@ -478,16 +494,17 @@ button{font:inherit;color:inherit}
       ['PWA', 'Apps web que se instalan como una app normal y funcionan sin conexión. Cinta guarda lo que escribes en el dispositivo y abre aunque no haya internet.', ['cinta']]
     ]],
     ['Backend y datos', [
-      ['Node.js', 'APIs REST para tiendas y sistemas: pedidos, inventario, pagos, reportes y correos automáticos.', ['tienda', 'toner', 'printflow']],
+      ['Node.js', 'APIs REST para tiendas y sistemas: pedidos, inventario, pagos, reportes y correos automáticos. En Teleconsulta, un servidor de WebSocket que conecta a médico y paciente.', ['tienda', 'toner', 'printflow', 'teleconsulta']],
       ['C# y .NET', 'El módulo de facturación electrónica: arma el XML, lo firma con XAdES, lo envía al SRI y devuelve el PDF. Tiene 79 pruebas automáticas.', ['factura']],
       ['Python', 'ERPNext está hecho en Python con Frappe; ahí construí el módulo SRI. También lo uso para scripts y para cargar datos.', ['erpnext']],
-      ['PostgreSQL', 'La base del ERP de la clínica y de PrintFlow. En los chatbots guarda conversaciones, horarios y citas.', ['clinica', 'printflow', 'automata']],
+      ['PostgreSQL', 'La base del ERP de la clínica y de PrintFlow. En los chatbots guarda conversaciones, horarios y citas.', ['clinica', 'printflow', 'automata', 'autoalojado']],
       ['MySQL', 'Catálogo, usuarios, pedidos e inventario de TonerExpress.', ['toner']],
       ['SQLite y D1', 'Para proyectos que tienen que ser simples de mantener. Agenda usa D1, el SQLite de Cloudflare, y la tienda usa SQLite.', ['agenda', 'tienda']]
     ]],
     ['Integraciones', [
       ['SRI', 'Facturas, notas de crédito y notas de débito autorizadas, en un módulo propio, en ERPNext y en la tienda. Además, una librería abierta que valida cédula, RUC y clave de acceso.', ['factura', 'erpnext', 'tienda', 'ecval']],
       ['WhatsApp', 'Chatbots que atienden y agendan por WhatsApp. En Agenda, el consultorio manda el recordatorio de la cita con un clic y el mensaje ya escrito.', ['automata', 'agenda']],
+      ['WebRTC', 'Video y audio directo entre navegadores. Teleconsulta lo usa para la llamada, el chat y la pantalla compartida; el servidor solo presenta a las dos partes.', ['teleconsulta']],
       ['Pagos', 'Cobros con tarjeta por Datafast en TonerExpress; Datafast y Stripe en la suite de chatbots para empresas.', ['toner']]
     ]],
     ['Automatización e IA', [
@@ -495,9 +512,10 @@ button{font:inherit;color:inherit}
       ['IA con LLM', 'Agentes que responden con la información real de cada negocio, consultan horarios libres y dejan la cita agendada.', ['automata']]
     ]],
     ['Infraestructura', [
-      ['Git y GitHub Actions', 'Cada cambio corre las pruebas solo. ec-validaciones prueba en tres versiones de Node; PrintFlow además pasa por SonarCloud y se despliega en Azure.', ['ecval', 'agenda', 'printflow']],
+      ['Git y GitHub Actions', 'Cada cambio corre las pruebas solo. ec-validaciones prueba en tres versiones de Node; PrintFlow además pasa por SonarCloud y se despliega en Azure.', ['ecval', 'agenda', 'teleconsulta', 'autoalojado', 'printflow']],
       ['Cloudflare', 'Cinta, Agenda, Conciliación bancaria y la demo de ec-validaciones están en Cloudflare Pages. Agenda usa además Functions y D1, sin servidor que mantener.', ['cinta', 'agenda', 'conciliacion', 'ecval']],
-      ['Docker', 'Cada servicio con su entorno, igual en mi máquina que en producción.', ['clinica', 'printflow']],
+      ['Docker', 'Cada servicio con su entorno, igual en mi máquina que en producción. En Autoalojado, Postgres corre en Docker con respaldos diarios.', ['clinica', 'printflow', 'autoalojado']],
+      ['Linux y nginx', 'Servidores propios con HTTPS, firewall y despliegues sin cortes. Lo dejé en scripts con pruebas en Autoalojado.', ['autoalojado']],
       ['AWS y Azure', 'ERPNext desplegado en AWS Lightsail para un cliente; PrintFlow en Azure con despliegue automático.', ['erpnext', 'printflow']]
     ]]
   ];
