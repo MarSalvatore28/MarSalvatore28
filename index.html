@@ -319,7 +319,7 @@ button{font:inherit;color:inherit}
   </dl>
   <div class="acciones">
     <a class="boton" href="#proyectos" data-en="See projects">Ver proyectos</a>
-    <a class="enlace" href="cv/Marlo-Valle-CV.pdf" download data-en="Download CV">Descargar CV</a>
+    <a class="enlace" href="cv/Marlo-Valle-CV.pdf" data-en-href="cv/Marlo-Valle-CV-EN.pdf" download data-en="Download CV">Descargar CV</a>
     <a class="enlace" href="https://github.com/MarSalvatore28">GitHub</a>
   </div>
 </section>
@@ -477,7 +477,7 @@ button{font:inherit;color:inherit}
 <section class="band" id="experiencia"><div class="wrap">
   <header class="cab">
     <h2 data-en="Experience">Experiencia</h2>
-    <p><span data-en="The full details are in my">El detalle completo está en mi</span> <a href="cv/Marlo-Valle-CV.pdf" download>CV</a>.</p>
+    <p><span data-en="The full details are in my">El detalle completo está en mi</span> <a href="cv/Marlo-Valle-CV.pdf" data-en-href="cv/Marlo-Valle-CV-EN.pdf" download>CV</a>.</p>
   </header>
   <ol class="exp">
     <li><p class="cuando" data-en="2025 – present">2025 – actualidad</p><div><h3 data-en="Independent full stack developer">Desarrollador full stack independiente</h3><p class="donde">Guayaquil</p></div><p data-en="My own online store and electronic invoicing module; websites and online stores for clients.">Tienda online y módulo de facturación electrónica propios; sitios y e-commerce para clientes.</p></li>
@@ -521,7 +521,7 @@ button{font:inherit;color:inherit}
     <li><a href="https://wa.me/593983405137"><span class="k">WhatsApp</span><span class="v">098 340 5137</span></a></li>
     <li><a href="mailto:marsalvatore2801@gmail.com"><span class="k" data-en="Email">Correo</span><span class="v">marsalvatore2801@gmail.com</span></a></li>
     <li><a href="https://github.com/MarSalvatore28"><span class="k">GitHub</span><span class="v">@MarSalvatore28</span></a></li>
-    <li><a href="cv/Marlo-Valle-CV.pdf" download><span class="k">CV</span><span class="v" data-en="Download as PDF">Descargar en PDF</span></a></li>
+    <li><a href="cv/Marlo-Valle-CV.pdf" data-en-href="cv/Marlo-Valle-CV-EN.pdf" download><span class="k">CV</span><span class="v" data-en="Download as PDF">Descargar en PDF</span></a></li>
   </ul>
 </div></section>
 </main>
@@ -540,7 +540,7 @@ button{font:inherit;color:inherit}
   if (idioma !== 'es' && idioma !== 'en') idioma = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en';
   const L = (es, en) => ({es, en});
   const tx = v => typeof v === 'string' ? v : v[idioma];
-  const ATRIBUTOS = ['alt', 'aria-label', 'title', 'content'];
+  const ATRIBUTOS = ['alt', 'aria-label', 'title', 'content', 'href'];
   const alCambiar = [];
   function traducirPagina() {
     document.documentElement.lang = idioma;
