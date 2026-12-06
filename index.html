@@ -22,6 +22,9 @@
 <meta name="twitter:description" content="Hago productos completos para negocios: la base de datos, la API, la interfaz y la puesta en producción. Y después me quedo para mantenerlos.">
 <meta name="twitter:image" content="https://marsalvatore28.github.io/MarSalvatore28/img/og.png">
 <meta name="theme-color" content="#15130f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/courier-prime-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -329,7 +332,8 @@ button{font:inherit;color:inherit}
     <h2 data-en="Projects">Proyectos</h2>
     <p data-en="Some are open source and others are client work: for those I show what they do, and the code stays private.">Algunos son de código abierto y otros son trabajos para clientes: de esos muestro lo que hacen, y el código queda privado.</p>
   </header>
-  <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar proyectos por tecnología" data-en-aria-label="Filter projects by technology"></div>
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar proyectos por tecnología" data-en-aria-label="Filter projects by technology"></div>
+  <p class="sr" id="filtroEstado" aria-live="polite"></p>
   <div id="listaProyectos">
     <div class="piezas" data-grupo>
       <article class="p pieza principal" id="p-cinta">
@@ -725,7 +729,15 @@ button{font:inherit;color:inherit}
     if (visibles.length % 2) visibles[visibles.length - 1].classList.add('sola');
     revisarLeer();
   }
-  barra.addEventListener('click', e => { const c = e.target.closest('.filtro'); if (c) filtrar(Number(c.dataset.i)); });
+  barra.addEventListener('click', e => {
+    const c = e.target.closest('.filtro'); if (!c) return;
+    const i = Number(c.dataset.i);
+    filtrar(i);
+    // Para lectores de pantalla: cuántos proyectos quedaron a la vista
+    const n = tarjetas.filter(t => !t.classList.contains('oculto')).length, nombre = tx(filtros[i][0]);
+    $('#filtroEstado').textContent = i === 0 ? tx(L(`Todos los proyectos: ${n}`, `All projects: ${n}`))
+      : tx(L(`${n} ${n === 1 ? 'proyecto' : 'proyectos'} con ${nombre}`, `${n} ${n === 1 ? 'project' : 'projects'} with ${nombre}`));
+  });
   alCambiar.push(() => {
     // Al cambiar de idioma se vuelven a escribir las etiquetas; el foco se queda en el mismo botón
     const enfocado = document.activeElement && document.activeElement.closest('.filtro');
