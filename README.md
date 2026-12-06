@@ -91,6 +91,31 @@ Plantillas listas para importar: agendamiento por WhatsApp con un agente de IA q
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Conciliación bancaria](https://github.com/MarSalvatore28/conciliacion)
+<a href="https://conciliacion.pages.dev"><img src="img/conciliacion.jpg" alt="Estado de conciliación bancaria" width="100%"/></a>
+
+Cruza el extracto del banco con el mayor contable: empareja por referencia, por monto y fecha, y junta depósitos que en libros son varios cobros. Explica cada pendiente y arma el estado de conciliación listo para imprimir. Los archivos no salen del navegador.
+
+`JavaScript` `CSV y Excel` `Cloudflare Pages`
+
+[Probar con el ejemplo](https://conciliacion.pages.dev) · [Código](https://github.com/MarSalvatore28/conciliacion)
+
+</td>
+<td width="50%" valign="top">
+
+### [Autoalojado](https://github.com/MarSalvatore28/autoalojado)
+
+Scripts en bash para publicar apps Node en un VPS propio, sin pagar plataforma: prepara el servidor (SSH, firewall, fail2ban), crea el sitio en nginx con HTTPS de Let's Encrypt, despliega por releases con prueba de salud y vuelve al anterior si algo falla. Postgres en Docker con respaldos diarios.
+
+`Bash` `nginx` `pm2` `PostgreSQL` `Docker` `bats`
+
+[Código y guía](https://github.com/MarSalvatore28/autoalojado)
+
+</td>
+</tr>
 </table>
 
 ## Trabajo para clientes
